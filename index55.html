@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تدريب الجمع والطرح – الصف الثاني</title>
+<meta name="claude:search" content="منصة تدريب رياضيات للصف الثاني الابتدائي في الجمع والطرح بإعادة التجميع وبدونها. فيها تمارين عشوائية بجدول المنازل، ومسابقة سباق صواريخ بالاختيار من متعدد، ولعبة جمع أم طرح، ولوحة قطع عشرية تفاعلية، ومولّد ورقة تدريب للطباعة بعدد مسائل يختاره المعلم. واجهة عربية فيروزية لأولياء الأمور والطلاب.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f8f7,#0f1f1d);--card:light-dark(#fff,#18302d);--ink:light-dark(#13302c,#e6f4f1);--mute:light-dark(#5b7671,#9dbab5);--teal:#00897b;--tealD:#00695c;--soft:light-dark(#e3f3f0,#1f3b37);--ones:light-dark(#d9f0d3,#2f5a33);--tens:light-dark(#fde2bf,#6b4a22);--ok:#2e9d4a;--red:#e53935;--amber:#ffb300;--line:light-dark(#1d2b29,#c9dcd8);--blue:#1e5fbf;--pink:#d81b60}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Tajawal,Tahoma,sans-serif;overflow-x:clip}
+h2{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 6px;font-weight:900}h3{margin:0 0 6px;font-size:21px}p{margin:0 0 10px}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;min-height:44px;padding:8px 18px;font-weight:800}
+button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.btn{background:var(--teal);color:#fff}.btn:hover{background:var(--tealD)}.ghost{background:var(--soft);color:var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.box{background:var(--card);border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 2px 0 light-dark(#d5ebe7,#0a1513)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{background:var(--soft);color:var(--ink);min-height:42px;padding:4px 14px}.seg button.on{background:var(--teal);color:#fff}
+.opt{display:flex;flex-direction:column;gap:4px}.opt>span{font-weight:800;font-size:15px;color:var(--mute)}
+.opts{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{body>*:not(#printArea){display:none!important}#printArea{display:block!important}body{background:#fff}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--teal);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:8px}
+.brand b{display:block;font-size:clamp(22px,3.4vw,32px);font-weight:900;line-height:1.15}
+.brand span{font-size:15px;opacity:.95}
+.teacher{text-align:left;font-size:15px;line-height:1.5}.teacher b{font-size:18px;display:block}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 16px;max-width:1240px;margin:0 auto}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:800;padding:9px 16px;border-radius:14px 14px 0 0;opacity:.88}
+nav a[aria-current=page]{background:var(--bg);color:var(--teal);opacity:1}
+</style>
+<header class="top">
+ <div class="wrap">
+  <div class="brand"><b>تدريب الجمع والطرح</b><span>الرياضيات · الصف الثاني الابتدائي · مدرسة هشام بن عبدالملك الابتدائية</span></div>
+  <div class="teacher">معلّم المادة<b>أ. محمد مشعل العنزي</b></div>
+ </div>
+ <nav id="nav">
+  <a href="#home">الرئيسية</a><a href="#drill">تمارين</a><a href="#race">المسابقة</a><a href="#pick">جمع أم طرح؟</a><a href="#sheet">ورقة تدريب</a><a href="regroup.html">لوحة التجميع</a>
+ </nav>
+</header>
+
+<main class="wrap">
+
+<!-- الرئيسية -->
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:center;margin-top:14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h2{font-size:clamp(30px,5vw,48px)}
+.hero p{font-size:19px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:10px 0 20px}
+.card{display:flex;flex-direction:column;gap:6px;background:var(--card);border-radius:22px;padding:18px;text-decoration:none;color:var(--ink);border:3px solid transparent;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--teal)}
+.card svg{width:64px;height:64px}
+.card b{font-size:22px}
+.card span{color:var(--mute);font-size:15px}
+.note{background:light-dark(#fff7dc,#3b3415);border-radius:18px;padding:12px 16px;font-size:16px}
+</style>
+<section id="s-home">
+ <div class="hero">
+  <div>
+   <h2>هيا نتدرّب على الجمع والطرح</h2>
+   <p>تمارين وألعاب ومسابقات في الجمع والطرح بإعادة التجميع وبدونها، تتجدد في كل مرة. اختر النشاط وابدأ.</p>
+   <div class="note">لوليّ الأمر: يكفي ١٠ دقائق يوميًا. ابدأوا بلوحة التجميع لفهم الفكرة، ثم التمارين، ثم المسابقة للمتعة.</div>
+  </div>
+  <svg viewBox="0 0 320 200" aria-hidden="true">
+   <rect x="0" y="10" width="320" height="180" rx="22" fill="#e3f3f0"/>
+   <g transform="translate(30,30)"><rect width="22" height="140" rx="4" fill="#f08a24" stroke="#b85c0a" stroke-width="3"/><rect x="30" width="22" height="140" rx="4" fill="#f08a24" stroke="#b85c0a" stroke-width="3"/><rect x="60" width="22" height="140" rx="4" fill="#8e5bd6" stroke="#5b35a0" stroke-width="3"/></g>
+   <g fill="#3fa7d6" stroke="#1f6f94" stroke-width="3"><rect x="140" y="120" width="22" height="22" rx="4"/><rect x="168" y="120" width="22" height="22" rx="4"/><rect x="196" y="120" width="22" height="22" rx="4"/><rect x="140" y="148" width="22" height="22" rx="4"/><rect x="168" y="148" width="22" height="22" rx="4"/></g>
+   <rect x="250" y="44" width="44" height="12" rx="6" fill="#d81b60"/><rect x="250" y="90" width="44" height="12" rx="6" fill="#1e5fbf"/><rect x="266" y="74" width="12" height="44" rx="6" fill="#1e5fbf"/>
+  </svg>
+ </div>
+ <div class="cards">
+  <a class="card" href="regroup.html"><svg viewBox="0 0 64 64"><rect x="6" y="8" width="10" height="48" rx="3" fill="#f08a24"/><rect x="20" y="8" width="10" height="48" rx="3" fill="#f08a24"/><g fill="#3fa7d6"><rect x="38" y="36" width="9" height="9" rx="2"/><rect x="50" y="36" width="9" height="9" rx="2"/><rect x="38" y="48" width="9" height="9" rx="2"/><rect x="50" y="48" width="9" height="9" rx="2"/></g></svg><b>لوحة إعادة التجميع</b><span>فكّ العشرة إلى ١٠ آحاد، وجمّع ١٠ آحاد في عشرة، مع شرح صامت</span></a>
+  <a class="card" href="#drill"><svg viewBox="0 0 64 64"><rect x="10" y="6" width="44" height="52" rx="8" fill="#00897b"/><path d="M20 22h24M20 32h24M20 42h14" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><b>تمارين عشوائية</b><span>١٠ مسائل جمع وطرح في جدول المنازل، تتجدد كل مرة</span></a>
+  <a class="card" href="#race"><svg viewBox="0 0 64 64"><path d="M8 32 L20 20 H44 Q58 23 62 32 Q58 41 44 44 H20 Z" fill="#1e5fbf"/><circle cx="44" cy="32" r="6" fill="#fff"/><path d="M8 32 L0 25 Q4 32 0 39 Z" fill="#ffb300"/></svg><b>المسابقة</b><span>سباق صواريخ بالاختيار من متعدد بين لاعبين</span></a>
+  <a class="card" href="#pick"><svg viewBox="0 0 64 64"><g fill="#e3f3f0" stroke="#00897b" stroke-width="3"><rect x="4" y="6" width="26" height="24" rx="5"/><rect x="34" y="6" width="26" height="24" rx="5"/><rect x="4" y="34" width="26" height="24" rx="5"/></g><rect x="34" y="34" width="26" height="24" rx="5" fill="#2e9d4a"/><text x="47" y="53" font-size="20" text-anchor="middle" fill="#fff" font-weight="900">−</text><text x="17" y="25" font-size="20" text-anchor="middle" fill="#00897b" font-weight="900">+</text></svg><b>جمع أم طرح؟</b><span>اضغط على المسائل المطلوبة قبل انتهاء الوقت</span></a>
+  <a class="card" href="#sheet"><svg viewBox="0 0 64 64"><rect x="12" y="4" width="40" height="56" rx="4" fill="#fff" stroke="#13302c" stroke-width="3"/><path d="M20 16h24M20 26h24M20 36h24M20 46h14" stroke="#00897b" stroke-width="4" stroke-linecap="round"/></svg><b>ورقة تدريب للطباعة</b><span>اختر عدد المسائل ونوعها واطبعها مع الحلول</span></a>
+ </div>
+</section>
+
+<!-- جدول المنازل المشترك -->
+<style>
+table.pv{border-collapse:collapse;font-size:30px;font-weight:900}
+table.pv td,table.pv th{border:3px solid var(--line);width:66px;height:54px;text-align:center;vertical-align:middle;padding:0;background:var(--card)}
+table.pv th{font-size:16px;height:34px}table.pv th.o{background:var(--ones)}table.pv th.t{background:var(--tens)}
+table.pv .e,table.pv .sg{border:0;width:34px;background:transparent;font-size:34px}
+table.pv tr.scr td{border:2px dashed light-dark(#b9c9c6,#46625d);height:30px;font-size:20px;color:var(--red)}
+table.pv tr.scr td.sg{border:0}
+table.pv tr.r td{border-top:6px solid var(--line)}
+.x{position:relative;display:inline-block;padding:0 .12em}
+.x::after{content:"";position:absolute;inset:-.02em -.06em;background:linear-gradient(to bottom right,transparent calc(50% - 2px),var(--red) calc(50% - 2px) calc(50% + 2px),transparent calc(50% + 2px))}
+.cell{width:100%;height:100%;min-height:50px;display:flex;align-items:center;justify-content:center;background:transparent;color:var(--teal);border-radius:0;padding:0;font-size:30px;font-weight:900}
+.cell.act{background:light-dark(#fff3c4,#4a4214)}.cell.ok{color:var(--ok)}.cell.no{color:var(--red)}
+.fb{font-weight:800;min-height:28px;text-align:center;font-size:19px}.fb.ok{color:var(--ok)}.fb.no{color:var(--red)}
+</style>
+
+<!-- تمارين عشوائية -->
+<style>
+.drill{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+@media(max-width:760px){.drill{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:60px;font-weight:900;color:var(--teal);line-height:1}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.dots i{width:24px;height:24px;border-radius:50%;background:var(--soft)}
+.dots i.ok{background:var(--ok)}.dots i.no{background:var(--red)}.dots i.cur{outline:3px solid var(--teal)}
+.dcard{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--bg);border-radius:20px;padding:16px}
+.optag{font-weight:900;font-size:18px;padding:2px 14px;border-radius:10px;color:#fff}
+#pad{position:fixed;inset-inline:0;bottom:0;background:var(--card);box-shadow:0 -4px 18px rgba(0,0,0,.15);padding:8px;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;z-index:20;transform:translateY(120%);transition:transform .2s;visibility:hidden}
+#pad.on{transform:none;visibility:visible}
+#pad button{min-width:52px;min-height:52px;font-size:28px;background:var(--soft);color:var(--ink)}
+#pad .k2{font-size:17px;background:var(--teal);color:#fff}
+</style>
+<section id="s-drill" hidden>
+ <div class="box">
+  <h2>تمارين عشوائية</h2>
+  <div class="opts">
+   <div class="opt"><span>العملية</span><div class="seg" data-g="d" data-k="op"><button data-v="add">جمع</button><button data-v="sub">طرح</button><button data-v="mix" class="on">مختلط</button></div></div>
+   <div class="opt"><span>إعادة التجميع</span><div class="seg" data-g="d" data-k="rg"><button data-v="yes">مع إعادة تجميع</button><button data-v="no">بدون</button><button data-v="mix" class="on">مختلط</button></div></div>
+   <button class="btn" id="dNew">١٠ مسائل جديدة</button>
+  </div>
+  <div class="dots" id="dDots"></div>
+  <div class="drill">
+   <div class="dcard" id="dCard"></div>
+   <div>
+    <p>الإجابات الصحيحة</p><div class="big" id="dScore">٠</div>
+    <p id="dMsg" style="font-size:20px;font-weight:800;margin-top:12px"></p>
+    <div class="row"><button class="btn" id="dCheck">تحقّق</button><button class="ghost" id="dNext">المسألة التالية</button></div>
+    <p style="color:var(--mute);font-size:15px;margin-top:10px">اضغط على خانة الآحاد واكتب بلوحة الأرقام، ثم العشرات. المربعات المنقّطة لكتابة إعادة التجميع.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- المسابقة -->
+<style>
+.setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:10px}
+.setup label{display:flex;flex-direction:column;gap:4px;font-weight:800}
+.setup input{font:inherit;font-size:17px;padding:8px 10px;border-radius:12px;border:2px solid var(--soft);background:var(--card);color:var(--ink);min-height:44px}
+.track{position:relative;height:84px;border-radius:16px;margin:10px 0;background:light-dark(#eaf5f3,#13302c) repeating-linear-gradient(to left,transparent 0 calc(100%/var(--n) - 2px),light-dark(#c4e1dc,#28504a) calc(100%/var(--n) - 2px) calc(100%/var(--n)));overflow:hidden}
+.track .nm{position:absolute;top:4px;right:12px;font-weight:800;font-size:16px}
+.track .flag{position:absolute;left:6px;top:14px;width:30px;height:56px}
+.track .rk{position:absolute;top:20px;width:76px;height:48px;transition:right .7s cubic-bezier(.3,1.4,.5,1);transform:scaleX(-1)}
+.track .sc{position:absolute;bottom:4px;right:12px;font-weight:900;font-size:18px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:center}
+@media(max-width:760px){.stage{grid-template-columns:minmax(0,1fr)}}
+.turn{font-size:24px;font-weight:900;padding:6px 18px;border-radius:14px;color:#fff;display:inline-block}
+.gq{font-size:22px;font-weight:800;margin-top:8px}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.choices button{font-size:40px;font-weight:900;min-height:92px;background:var(--soft);color:var(--ink)}
+.choices button.ok{background:var(--ok);color:#fff}.choices button.no{background:var(--red);color:#fff}
+.timer{height:14px;border-radius:10px;background:var(--soft);overflow:hidden;margin:10px 0}.timer i{display:block;height:100%;background:var(--teal);width:100%}
+.win{text-align:center;padding:26px 10px}.win .big{font-size:clamp(40px,8vw,72px)}
+.conf{position:fixed;top:-20px;width:12px;height:18px;z-index:50;animation:fall 2.6s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+<section id="s-race" hidden>
+ <div class="box" id="gSetup">
+  <h2>مسابقة سباق الصواريخ</h2>
+  <p>لاعبان يتناوبان. كل إجابة صحيحة تقدّم صاروخ اللاعب خطوة، ومن يصل إلى العلم أولًا يفوز.</p>
+  <div class="opts">
+   <div class="opt"><span>العملية</span><div class="seg" data-g="g" data-k="op"><button data-v="add">جمع</button><button data-v="sub">طرح</button><button data-v="mix" class="on">مختلط</button></div></div>
+   <div class="opt"><span>إعادة التجميع</span><div class="seg" data-g="g" data-k="rg"><button data-v="yes" class="on">مع إعادة تجميع</button><button data-v="no">بدون</button><button data-v="mix">مختلط</button></div></div>
+   <div class="opt"><span>الخطوات للفوز</span><div class="seg" data-g="g" data-k="goal"><button data-v="5">٥</button><button data-v="7" class="on">٧</button><button data-v="10">١٠</button></div></div>
+   <div class="opt"><span>وقت السؤال</span><div class="seg" data-g="g" data-k="time"><button data-v="20">٢٠ ث</button><button data-v="30" class="on">٣٠ ث</button><button data-v="45">٤٥ ث</button><button data-v="0">بدون</button></div></div>
+  </div>
+  <div class="setup">
+   <label>اسم اللاعب الأول <input id="gA" value="الطالب"></label>
+   <label>اسم اللاعب الثاني <input id="gB" value="وليّ الأمر"></label>
+  </div>
+  <div class="row" style="margin-top:14px"><button class="btn" id="gStart" style="font-size:22px;padding:10px 34px">ابدأ السباق</button></div>
+ </div>
+ <div class="box" id="gPlay" hidden>
+  <div id="tracks"></div>
+  <div class="stage">
+   <div style="text-align:center"><div class="turn" id="gTurn"></div><div class="gq" id="gQ"></div><div id="gCard" style="display:flex;justify-content:center;margin-top:8px"></div></div>
+   <div>
+    <div class="timer"><i id="gBar"></i></div>
+    <div class="choices" id="gChoices"></div>
+    <p class="fb" id="gFb" style="margin-top:12px"></p>
+    <div class="row"><button class="ghost" id="gSkip">السؤال التالي</button><button class="ghost" id="gStop">إنهاء السباق</button></div>
+   </div>
+  </div>
+ </div>
+ <div class="box win" id="gWin" hidden>
+  <p style="font-size:22px">الفائز</p><div class="big" id="gWinner"></div>
+  <p id="gFinal" style="font-size:22px;margin:12px 0 20px"></p>
+  <button class="btn" id="gAgain">سباق جديد</button>
+ </div>
+</section>
+
+<!-- جمع أم طرح -->
+<style>
+#s-pick .pk{display:flex;flex-direction:column;gap:8px;height:480px;padding:10px 0}
+.phud{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.chip{background:var(--card);border-radius:12px;padding:4px 14px;font-weight:900;font-size:18px}
+.pbar{height:10px;border-radius:8px;background:var(--soft);overflow:hidden}.pbar i{display:block;height:100%;width:100%;background:var(--amber);transition:width .2s linear}
+.board{flex:1;min-height:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:clamp(4px,1vmin,10px)}
+@media(orientation:portrait){.board{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr))}}
+.p{background:var(--card);border:3px solid var(--soft);border-radius:12px;font-weight:900;color:var(--ink);padding:2px;min-height:0;container-type:size;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.p:hover{border-color:var(--teal)}
+.p.ok{background:var(--ok);border-color:var(--ok);color:#fff}.p.no{background:var(--red);border-color:var(--red);color:#fff;animation:shake .35s}
+.p.miss{border-color:var(--amber);border-style:dashed;background:light-dark(#fff6d6,#3b3415)}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.v{font-size:min(30cqh,40cqw);line-height:1.02;display:grid;grid-template-columns:auto auto;justify-content:center;font-variant-numeric:tabular-nums}
+.v>span:nth-child(odd){padding-left:8px}.v .n{direction:ltr;text-align:right;min-width:2.2ch}.v .r{border-top:max(2px,.12em) solid currentColor}
+.pq{background:var(--card);border-radius:16px;padding:6px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border:3px solid var(--teal)}
+.pq p{margin:0;font-size:clamp(18px,3vw,26px);font-weight:900}
+.pq b{padding:0 12px;border-radius:12px;color:#fff}.pq b.sub{background:var(--pink)}.pq b.add{background:var(--blue)}
+.ov{position:fixed;inset:0;background:rgba(0,40,36,.55);display:flex;align-items:center;justify-content:center;padding:16px;z-index:30}
+.ov[hidden]{display:none}
+.dlg{background:var(--card);border-radius:24px;padding:22px;max-width:560px;width:100%;text-align:center;max-height:94vh;overflow:auto}
+.dlg .opt{text-align:start;margin:12px 0}
+.stars{font-size:52px;color:var(--amber);letter-spacing:6px}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.res div{background:var(--soft);border-radius:14px;padding:10px}.res b{display:block;font-size:30px}
+</style>
+<section id="s-pick" hidden>
+ <div class="pk">
+  <div class="phud"><div class="row"><span class="chip" id="pTime">الوقت ٠</span><span class="chip" id="pScore">صحيح ٠</span><span class="chip" id="pLeft">باقي ٠</span></div></div>
+  <div class="pbar"><i id="pBar"></i></div>
+  <div class="board" id="board"></div>
+  <div class="pq"><div><p id="pText"></p><div class="fb" id="pFb" style="text-align:start"></div></div>
+   <div class="row"><button class="btn" id="pDone">انتهيت</button><button class="btn" id="pNew" style="background:var(--blue)">جولة جديدة</button><button class="ghost" id="pSet">الإعدادات</button></div></div>
+ </div>
+ <div class="ov" id="pStartOv"><div class="dlg">
+  <h2>جمع أم طرح؟</h2>
+  <p>لوحة فيها ٣٠ مسألة محلولة. اقرأ السؤال أسفلها واضغط على المسائل المطلوبة فقط قبل انتهاء الوقت.</p>
+  <div class="opt"><span>المطلوب</span><div class="seg" data-g="p" data-k="target"><button data-v="sub" class="on">مسائل الطرح</button><button data-v="add">مسائل الجمع</button><button data-v="mix">عشوائي</button></div></div>
+  <div class="opt"><span>الوقت</span><div class="seg" data-g="p" data-k="time"><button data-v="45">٤٥ ثانية</button><button data-v="60" class="on">دقيقة</button><button data-v="90">دقيقة ونصف</button><button data-v="120">دقيقتان</button></div></div>
+  <button class="btn" id="pGo" style="font-size:22px;padding:10px 40px">ابدأ</button>
+ </div></div>
+ <div class="ov" id="pEndOv" hidden><div class="dlg">
+  <h2 id="peTitle"></h2><div class="stars" id="peStars"></div>
+  <div class="res"><div>صحيحة<b id="peOk" style="color:var(--ok)"></b></div><div>خاطئة<b id="peNo" style="color:var(--red)"></b></div><div>فاتتني<b id="peMiss" style="color:var(--amber)"></b></div></div>
+  <div class="row" style="justify-content:center"><button class="btn" id="peAgain">جولة جديدة</button><button class="ghost" id="peSee">أرني اللوحة</button><button class="ghost" id="peSet">الإعدادات</button></div>
+ </div></div>
+</section>
+
+<!-- ورقة التدريب -->
+<style>
+.paper{background:#fff;border-radius:6px;margin-top:14px;box-shadow:0 4px 20px rgba(0,0,0,.15);overflow:auto;max-height:80vh}
+.paper .ws{zoom:var(--z,1);margin:0 auto}
+</style>
+<section id="s-sheet" hidden>
+ <div class="box">
+  <h2>ورقة تدريب للطباعة</h2>
+  <p>اختر عدد المسائل ونوعها، ثم اطبع. كل ضغطة على «نموذج جديد» تغيّر الأعداد.</p>
+  <div class="opts">
+   <div class="opt"><span>عدد المسائل</span><div class="seg" data-g="w" data-k="n"><button data-v="1">١</button><button data-v="2">٢</button><button data-v="4" class="on">٤</button><button data-v="8">٨</button><button data-v="10">١٠</button></div></div>
+   <div class="opt"><span>العملية</span><div class="seg" data-g="w" data-k="op"><button data-v="add">جمع</button><button data-v="sub" class="on">طرح</button><button data-v="mix">مختلط</button></div></div>
+   <div class="opt"><span>إعادة التجميع</span><div class="seg" data-g="w" data-k="rg"><button data-v="yes" class="on">مع إعادة تجميع</button><button data-v="no">بدون</button><button data-v="mix">مختلط</button></div></div>
+   <div class="opt"><span>النسخة</span><div class="seg" data-g="w" data-k="key"><button data-v="0" class="on">للطالب</button><button data-v="1">الحلول</button></div></div>
+  </div>
+  <div class="row" style="margin-top:14px"><button class="ghost" id="wNew">نموذج جديد</button><button class="btn" id="wPrint">طباعة الورقة</button><span class="fb" id="wMsg"></span></div>
+  <div class="paper" id="wPaper"><div id="wPrev"></div></div>
+ </div>
+</section>
+
+</main>
+
+<style>
+footer{text-align:center;color:var(--mute);font-size:14px;padding:18px 10px 90px}
+</style>
+<footer>إعداد معلّم المادة: أ. محمد مشعل العنزي · مدرسة هشام بن عبدالملك الابتدائية</footer>
+
+<div id="pad" aria-label="لوحة الأرقام"></div>
+<div id="printArea" hidden></div>
+
+<style id="wsCss">
+.ws{font-family:Tajawal,Tahoma,sans-serif;direction:rtl;color:#000;background:#fff;width:210mm;height:296mm;padding:10mm 12mm;display:flex;flex-direction:column;box-sizing:border-box;line-height:1.4}
+.ws .wh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:3px double #000;padding-bottom:6px}
+.ws .wh .c{text-align:center}.ws .wh .c b{display:block;font-size:34px;font-weight:900;line-height:1.1}.ws .wh .c span{font-size:16px;font-weight:700}
+.ws .wh .l{text-align:left;font-weight:800;font-size:15px}.ws .wh .r{font-weight:800;font-size:15px}
+.ws .wi{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0 6px;font-weight:800;font-size:16px;flex-wrap:wrap}
+.ws .dg i{display:inline-block;width:46px;height:32px;border:2px solid #000;border-radius:6px;vertical-align:middle}
+.ws .wq{font-size:16px;font-weight:800;background:#eee;padding:2px 10px;border-right:6px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ws .wg{flex:1;display:grid;gap:7mm 6mm;align-content:space-evenly;justify-content:center;padding:4mm 0}
+.ws .pb{border:3px solid #000;border-radius:16px;padding:calc(var(--c)*.5) calc(var(--c)*.15) calc(var(--c)*.15);position:relative;display:flex;justify-content:center}
+.ws .pb .n{position:absolute;top:6px;right:50%;transform:translateX(50%);background:#000;color:#fff;border-radius:6px;padding:0 10px;font-weight:900;font-size:calc(var(--c)*.24);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ws table{border-collapse:collapse;font-weight:900}
+.ws td,.ws th{border:2px solid #000;width:var(--c);height:calc(var(--c)*.92);text-align:center;padding:0;font-size:calc(var(--c)*.7);line-height:1}
+.ws th{font-size:calc(var(--c)*.2);height:calc(var(--c)*.36);background:#e6e6e6;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ws .e,.ws .sg{border:0;background:none;width:calc(var(--c)*.48)}
+.ws tr.sc td{border:2px dashed #888;height:calc(var(--c)*.48);font-size:calc(var(--c)*.34)}.ws tr.sc td.sg{border:0}
+.ws tr.r td{border-top:4px solid #000}
+.ws .k{color:#777}
+.ws .xx{position:relative;display:inline-block;padding:0 .1em}
+.ws .xx::after{content:"";position:absolute;inset:0 -.05em;background:linear-gradient(to bottom right,transparent calc(50% - 2px),#777 calc(50% - 2px) calc(50% + 2px),transparent calc(50% + 2px))}
+.ws .wf{display:flex;justify-content:space-between;font-size:13px;font-weight:700;border-top:1.5px solid #000;padding-top:4px}
+@page{size:A4;margin:0}
+</style>
+
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).replace(/\d/g,d=>AR[d]),en=s=>String(s).replace(/[٠-٩]/g,d=>AR.indexOf(d));
+const $=id=>document.getElementById(id);
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const T=n=>Math.floor(n/10),O=n=>n%10;
+const res=q=>q.op==='add'?q.a+q.b:q.a-q.b;
+const needR=q=>q.op==='add'?O(q.a)+O(q.b)>=10:O(q.b)>O(q.a);
+let ac;
+function beep(ok){try{ac=ac||new AudioContext();const t=ac.currentTime;(ok?[523,659,784]:[220,180]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.type=ok?'triangle':'sawtooth';g.gain.setValueAtTime(.15,t+i*.11);g.gain.exponentialRampToValueAtTime(.001,t+i*.11+.22);o.connect(g).connect(ac.destination);o.start(t+i*.11);o.stop(t+i*.11+.28)})}catch(e){}}
+function confetti(){for(let i=0;i<60;i++){const d=document.createElement('div');d.className='conf';d.style.left=Math.random()*100+'vw';d.style.background=['#ffb300','#00897b','#e53935','#1e5fbf','#d81b60'][i%5];d.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),3600)}}
+
+/* مولّد المسائل: العملية + إعادة التجميع */
+function gen1(op,rg){
+ const want=rg==='mix'?Math.random()<.6:rg==='yes';
+ for(let k=0;k<500;k++){
+  const one=Math.random()<.3;
+  if(op==='sub'){const at=rnd(2,9),ao=rnd(0,9),a=at*10+ao;let bo;
+   if(want){if(ao>8)continue;bo=rnd(ao+1,9)}else bo=rnd(0,ao);
+   const b=one?bo:rnd(1,at-1)*10+bo;if(b<1||a-b<1)continue;return {a,b,op}}
+  else{const ao=rnd(0,9);let bo;if(want){if(ao<1)continue;bo=rnd(10-ao,9)}else{bo=rnd(0,9-ao)}
+   const at=rnd(1,8),bt=one?0:rnd(1,8),a=at*10+ao,b=bt*10+bo;if(b<1||a+b>99)continue;return {a,b,op}}
+ }
+ return op==='sub'?{a:42,b:17,op}:{a:36,b:27,op};
+}
+function gen(op,rg,seen){const o=op==='mix'?(Math.random()<.5?'add':'sub'):op;for(let k=0;k<50;k++){const q=gen1(o,rg),key=q.a+q.op+q.b;if(!seen||!seen.has(key)){seen&&seen.add(key);return q}}return gen1(o,rg)}
+
+/* الإعدادات المقسّمة */
+const OPT={d:{op:'mix',rg:'mix'},g:{op:'mix',rg:'yes',goal:7,time:30},p:{target:'sub',time:60},w:{n:4,op:'sub',rg:'yes',key:'0'}};
+document.querySelectorAll('.seg[data-g]').forEach(sg=>sg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const v=b.dataset.v;OPT[sg.dataset.g][sg.dataset.k]=isNaN(v)?v:+v;
+ if(sg.dataset.g==='d')dNewSet();if(sg.dataset.g==='w'){if(sg.dataset.k==='key')drawWS();else newWS()}}));
+
+/* التنقل */
+const SECS=['home','drill','race','pick','sheet'];
+function route(){const h=(location.hash||'#home').slice(1),id=SECS.includes(h)?h:'home';
+ SECS.forEach(s=>$('s-'+s).hidden=s!==id);
+ document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+id));
+ document.querySelectorAll('#nav a[aria-current]').forEach(a=>a.setAttribute('aria-current','page'));
+ setAct(null);if(id!=='pick')pStop();if(id!=='race')gStopT();
+ if(id==='pick'){fitPick();if(!PG)$('pStartOv').hidden=false}
+ window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+
+/* جدول المنازل */
+function pv(q,mode,rgShow){
+ const {a,b,op}=q,r=res(q),nr=needR(q);let tA=ar(T(a)),oA=ar(O(a)),s1='',s2='';
+ if(rgShow&&nr){if(op==='sub'){tA=`<span class="x">${tA}</span>`;oA=`<span class="x">${oA}</span>`;s1=ar(O(a)+10);s2=ar(T(a)-1)}else s2=ar(1)}
+ let last;
+ if(mode==='in')last=`<td><button class="cell" data-a="${O(r)}"></button></td><td><button class="cell" data-a="${T(r)}" data-z="${T(r)===0?1:''}"></button></td>`;
+ else if(mode==='q')last='<td>؟</td><td>؟</td>';
+ else last=`<td>${ar(O(r))}</td><td>${T(r)?ar(T(r)):''}</td>`;
+ return `<table class="pv"><tr><th class="e"></th><th class="o">آحاد</th><th class="t">عشرات</th></tr>
+ <tr class="scr"><td class="sg"></td><td>${s1}</td><td>${s2}</td></tr>
+ <tr><td class="sg"></td><td>${oA}</td><td>${tA}</td></tr>
+ <tr><td class="sg">${op==='add'?'+':'−'}</td><td>${ar(O(b))}</td><td>${b>=10?ar(T(b)):''}</td></tr>
+ <tr class="r"><td class="sg"></td>${last}</tr></table>`}
+
+/* لوحة الأرقام */
+let act=null;
+$('pad').innerHTML=[...AR].map((d,i)=>`<button data-d="${i}">${d}</button>`).join('')+'<button class="k2" data-d="del">مسح</button><button class="k2" data-d="x">إغلاق</button>';
+function setAct(c){if(act)act.classList.remove('act');act=c;if(c)c.classList.add('act');$('pad').classList.toggle('on',!!c)}
+function typeD(d){if(!act)return;if(d==='del'){act.textContent='';act.dataset.v='';return}
+ act.textContent=AR[d];act.dataset.v=d;act.classList.remove('ok','no');const all=[...act.closest('.dcard').querySelectorAll('.cell')],i=all.indexOf(act);setAct(all[i+1]||null)}
+$('pad').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset.d;if(d==='x')setAct(null);else typeD(d==='del'?'del':+d)});
+document.addEventListener('keydown',e=>{if(!act)return;const k=en(e.key);if(/^\d$/.test(k)){typeD(+k);e.preventDefault()}else if(e.key==='Backspace'){typeD('del');e.preventDefault()}});
+document.addEventListener('click',e=>{const c=e.target.closest('#dCard .cell');if(c)setAct(c)});
+
+/* تمارين عشوائية */
+let D={qs:[],i:0,res:[]};
+function dNewSet(){const s=new Set();D.qs=Array.from({length:10},()=>gen(OPT.d.op,OPT.d.rg,s));D.i=0;D.res=[];dDraw()}
+function dDraw(){const q=D.qs[D.i];
+ $('dCard').innerHTML=`<span class="optag" style="background:${q.op==='add'?'var(--blue)':'var(--pink)'}">${q.op==='add'?'جمع':'طرح'}</span>${pv(q,'in')}<div class="fb" id="dFb"></div>`;
+ $('dDots').innerHTML=D.qs.map((_,i)=>`<i class="${D.res[i]===true?'ok':D.res[i]===false?'no':''}${i===D.i?' cur':''}"></i>`).join('');
+ $('dScore').textContent=ar(D.res.filter(Boolean).length);$('dMsg').textContent=`المسألة ${ar(D.i+1)} من ١٠`;setAct(null)}
+$('dCheck').onclick=()=>{let all=true;const cs=[...$('dCard').querySelectorAll('.cell')];
+ cs.forEach(c=>{const v=c.dataset.v??'';const ok=v===c.dataset.a||(!!c.dataset.z&&v==='');c.classList.toggle('ok',ok);c.classList.toggle('no',!ok);if(!ok)all=false});
+ beep(all);$('dFb').textContent=all?'أحسنت! إجابة صحيحة':'حاول مرة أخرى';$('dFb').className='fb '+(all?'ok':'no');
+ if(D.res[D.i]===undefined)D.res[D.i]=all;$('dScore').textContent=ar(D.res.filter(Boolean).length);
+ $('dDots').children[D.i].className=(D.res[D.i]?'ok':'no')+' cur';
+ if(!all){const q=D.qs[D.i];setTimeout(()=>{$('dCard').querySelector('table').outerHTML=pv(q,'show',true);$('dFb').textContent='هذا هو الحل، انظر إلى إعادة التجميع';$('dFb').className='fb'},1100)}
+ else if(needR(D.qs[D.i]))setTimeout(()=>{const q=D.qs[D.i];$('dCard').querySelector('table').outerHTML=pv(q,'show',true)},700);
+ setAct(null);
+ if(D.i===9){const n=D.res.filter(Boolean).length;$('dMsg').textContent=`انتهت المجموعة: ${ar(n)} من ١٠`;if(n>=8)confetti()}};
+$('dNext').onclick=()=>{if(D.res[D.i]===undefined)D.res[D.i]=false;if(D.i<9){D.i++;dDraw()}else dNewSet()};
+$('dNew').onclick=dNewSet;
+
+/* المسابقة */
+const COL=['#1e5fbf','#d81b60'];
+const rocket=c=>`<svg class="rk" viewBox="0 0 76 48"><path d="M8 24 L22 10 H52 Q70 14 74 24 Q70 34 52 38 H22 Z" fill="${c}"/><circle cx="52" cy="24" r="7" fill="#fff"/><circle cx="52" cy="24" r="4" fill="#9fd8ff"/><path d="M26 10 L18 0 H34 Z M26 38 L18 48 H34 Z" fill="${c}"/><path d="M8 24 L0 16 Q4 24 0 32 Z" fill="#ffb300"/></svg>`;
+const flag=`<svg class="flag" viewBox="0 0 30 56"><rect x="2" y="0" width="3" height="56" fill="#555"/><path d="M5 2 H28 V20 H5 Z" fill="#111"/><path d="M5 2h6v6H5zm12 0h6v6h-6zM11 8h6v6h-6zm12 0h5v6h-5zM5 14h6v6H5zm12 0h6v6h-6z" fill="#fff"/></svg>`;
+let G=null,gtm=null;const gStopT=()=>{clearInterval(gtm);gtm=null;if(G)clearTimeout(G.nx)};
+$('gStart').onclick=()=>{const o=OPT.g;
+ G={names:[$('gA').value.trim()||'اللاعب الأول',$('gB').value.trim()||'اللاعب الثاني'],goal:o.goal,time:o.time,op:o.op,rg:o.rg,sc:[0,0],turn:0,lock:false};
+ $('tracks').innerHTML=[0,1].map(t=>`<div class="track" style="--n:${G.goal+1}"><span class="nm" style="color:${COL[t]}">${esc(G.names[t])}</span>${flag}${rocket(COL[t])}<span class="sc" id="sc${t}"></span></div>`).join('');
+ $('gSetup').hidden=true;$('gWin').hidden=true;$('gPlay').hidden=false;gMove();gAsk()};
+function gMove(){document.querySelectorAll('.track').forEach((tr,t)=>{tr.querySelector('.rk').style.right=`calc(${G.sc[t]/G.goal} * (100% - 120px) + 8px)`;$('sc'+t).textContent=ar(G.sc[t])})}
+function gAsk(){gStopT();G.lock=false;const t=G.turn,q=gen(G.op,G.rg);G.q=q;let opts;
+ if(Math.random()<.25){G.kind='yn';G.ans=needR(q)?'1':'0';$('gQ').textContent='هل نحتاج إلى إعادة تجميع؟';opts=[['1','نعم'],['0','لا']]}
+ else{G.kind='r';const c=res(q);G.ans=String(c);$('gQ').textContent=q.op==='add'?'ما ناتج الجمع؟':'ما ناتج الطرح؟';
+  const wrongNoRg=q.op==='add'?(T(q.a)+T(q.b))*10+O(O(q.a)+O(q.b)):(T(q.a)-T(q.b))*10+Math.abs(O(q.a)-O(q.b));
+  const cand=shuf([c+1,c-1,c+10,c-10,wrongNoRg,c+2,c-2].filter(x=>x>=0&&x<100&&x!==c));
+  const o=[c];for(const x of cand){if(o.length===4)break;if(!o.includes(x))o.push(x)}while(o.length<4){const x=rnd(0,99);if(!o.includes(x))o.push(x)}
+  opts=shuf(o).map(x=>[String(x),ar(x)])}
+ $('gTurn').textContent='دور: '+G.names[t];$('gTurn').style.background=COL[t];
+ $('gCard').innerHTML=pv(q,'q');
+ $('gChoices').innerHTML=opts.map(o=>`<button data-o="${o[0]}">${o[1]}</button>`).join('');
+ $('gFb').textContent='';$('gFb').className='fb';const bar=$('gBar');bar.style.width='100%';
+ if(G.time){const st=Date.now();gtm=setInterval(()=>{const left=1-(Date.now()-st)/(G.time*1000);bar.style.width=Math.max(0,left*100)+'%';if(left<=0)gAnswer(null)},100)}}
+function gAnswer(o){if(G.lock)return;G.lock=true;clearInterval(gtm);const t=G.turn,q=G.q;
+ document.querySelectorAll('#gChoices button').forEach(x=>{if(x.dataset.o===G.ans)x.classList.add('ok');else if(x.dataset.o===o)x.classList.add('no')});
+ const ok=o===G.ans;beep(ok);
+ const expl=G.kind==='yn'?(needR(q)?(q.op==='add'?`نعم، لأن ${ar(O(q.a))} + ${ar(O(q.b))} = ${ar(O(q.a)+O(q.b))} أكثر من ٩`:`نعم، لأن ${ar(O(q.a))} أقل من ${ar(O(q.b))}`):'لا، الآحاد تكفي'):`الناتج ${ar(res(q))}`;
+ if(ok){G.sc[t]++;gMove();$('gFb').textContent='صحيح! '+expl;$('gFb').className='fb ok'}else{$('gFb').textContent=(o===null?'انتهى الوقت. ':'')+expl;$('gFb').className='fb no'}
+ $('gCard').innerHTML=pv(q,'show',true);
+ if(G.sc[t]>=G.goal){setTimeout(()=>gWin(t),1200);return}
+ G.turn=1-t;G.nx=setTimeout(()=>{if(!$('gPlay').hidden)gAsk()},2600)}
+$('gChoices').addEventListener('click',e=>{const b=e.target.closest('button');if(b)gAnswer(b.dataset.o)});
+$('gSkip').onclick=()=>{if(!G.lock)G.turn=1-G.turn;gAsk()};
+$('gStop').onclick=()=>{gStopT();gWin(G.sc[0]===G.sc[1]?-1:G.sc[0]>G.sc[1]?0:1)};
+function gWin(t){gStopT();$('gPlay').hidden=true;$('gWin').hidden=false;$('gWinner').textContent=t<0?'تعادل':G.names[t];$('gWinner').style.color=t<0?'var(--teal)':COL[t];
+ $('gFinal').textContent=`${G.names[0]} ${ar(G.sc[0])} – ${ar(G.sc[1])} ${G.names[1]}`;if(t>=0){beep(true);confetti()}}
+$('gAgain').onclick=()=>{$('gWin').hidden=true;$('gSetup').hidden=false};
+
+/* جمع أم طرح */
+let PG=null,ptm=null;
+function pStop(){clearInterval(ptm)}
+function fitPick(){const el=document.querySelector('#s-pick .pk');requestAnimationFrame(()=>{const top=el.getBoundingClientRect().top+scrollY;el.style.height=Math.max(440,innerHeight-top-6)+'px'})}
+window.addEventListener('resize',()=>{if(!$('s-pick').hidden)fitPick()});
+function pRound(){const o=OPT.p,target=o.target==='mix'?(Math.random()<.5?'sub':'add'):o.target;const n=rnd(11,15),seen=new Set(),ps=[];
+ for(let i=0;i<30;i++){const op=i<n?target:(target==='sub'?'add':'sub');ps.push(gen(op,'mix',seen))}
+ PG={target,ps:shuf(ps),need:n,ok:0,no:0,left:o.time,over:false,time:o.time};
+ $('board').innerHTML=PG.ps.map((q,i)=>`<button class="p" data-i="${i}"><span class="v"><span></span><span class="n">${ar(q.a)}</span><span>${q.op==='sub'?'−':'+'}</span><span class="n">${ar(q.b)}</span><span class="r"></span><span class="n r">${ar(res(q))}</span></span></button>`).join('');
+ $('pText').innerHTML=`اضغط على جميع المسائل التي فيها <b class="${target}">${target==='sub'?'طرح −':'جمع +'}</b>`;$('pFb').textContent='';pHud();
+ pStop();const st=Date.now();ptm=setInterval(()=>{PG.left=Math.max(0,PG.time-(Date.now()-st)/1000);pHud();if(PG.left<=0)pEnd()},200)}
+function pHud(){$('pTime').textContent='الوقت '+ar(Math.ceil(PG.left));$('pScore').textContent='صحيح '+ar(PG.ok);$('pLeft').textContent='باقي '+ar(PG.need-PG.ok);$('pBar').style.width=(PG.left/PG.time*100)+'%'}
+$('board').addEventListener('click',e=>{const b=e.target.closest('.p');if(!b||!PG||PG.over||b.disabled)return;const q=PG.ps[b.dataset.i];b.disabled=true;
+ if(q.op===PG.target){b.classList.add('ok');PG.ok++;beep(true);$('pFb').textContent='أحسنت!';$('pFb').className='fb ok'}
+ else{b.classList.add('no');PG.no++;beep(false);$('pFb').textContent=`هذه مسألة ${q.op==='sub'?'طرح':'جمع'}، انظر إلى الإشارة`;$('pFb').className='fb no'}
+ pHud();if(PG.ok===PG.need)setTimeout(pEnd,400)});
+function pEnd(){if(PG.over)return;PG.over=true;pStop();let miss=0;
+ document.querySelectorAll('.p').forEach(b=>{const q=PG.ps[b.dataset.i];if(q.op===PG.target&&!b.classList.contains('ok')){b.classList.add('miss');miss++}b.disabled=true});
+ const pct=Math.max(0,(PG.ok-PG.no)/PG.need),st=pct>=.9?3:pct>=.6?2:pct>=.3?1:0;
+ $('peTitle').textContent=st===3?'ممتاز!':st===2?'أحسنت!':st===1?'جيد، حاول مرة أخرى':'لا بأس، نحاول من جديد';
+ $('peStars').textContent='★'.repeat(st)+'☆'.repeat(3-st);$('peOk').textContent=ar(PG.ok);$('peNo').textContent=ar(PG.no);$('peMiss').textContent=ar(miss);
+ $('pEndOv').hidden=false;if(st===3)confetti()}
+$('pGo').onclick=()=>{$('pStartOv').hidden=true;pRound()};
+$('pDone').onclick=()=>{if(PG&&!PG.over)pEnd()};
+$('pNew').onclick=()=>{$('pEndOv').hidden=true;pRound()};
+$('peAgain').onclick=()=>{$('pEndOv').hidden=true;pRound()};
+$('peSee').onclick=()=>{$('pEndOv').hidden=true;$('pFb').textContent='الأخضر صحيح، الأحمر خطأ، والإطار الأصفر مسائل فاتتك';$('pFb').className='fb'};
+const pSet=()=>{pStop();if(PG)PG.over=true;$('pEndOv').hidden=true;$('pStartOv').hidden=false};
+$('pSet').onclick=pSet;$('peSet').onclick=pSet;
+$('pStartOv').addEventListener('click',e=>{if(e.target.id==='pStartOv'&&PG){$('pStartOv').hidden=true}});
+
+/* ورقة التدريب */
+const SIZES={1:[1,185],2:[2,118],4:[2,86],8:[3,57],10:[4,60]};
+let WS=[];
+function newWS(){const s=new Set();WS=Array.from({length:OPT.w.n},()=>gen(OPT.w.op,OPT.w.rg,s));drawWS()}
+function wsHTML(key){
+ const n=WS.length,[cols,c]=SIZES[n],K=x=>key?`<span class="k">${x}</span>`:'';
+ const opName=OPT.w.op==='add'?'الجمع':OPT.w.op==='sub'?'الطرح':'الجمع والطرح';
+ const rgName=OPT.w.rg==='yes'?' بإعادة التجميع':OPT.w.rg==='no'?' بدون إعادة التجميع':'';
+ const box=(q,i)=>{const r=res(q),nr=needR(q),sub=q.op==='sub';
+  const s1=key&&nr&&sub?K(ar(O(q.a)+10)):'',s2=key&&nr?K(sub?ar(T(q.a)-1):ar(1)):'';
+  const oA=key&&nr&&sub?`<span class="xx">${ar(O(q.a))}</span>`:ar(O(q.a)),tA=key&&nr&&sub?`<span class="xx">${ar(T(q.a))}</span>`:ar(T(q.a));
+  return `<div class="pb">${n>1?`<span class="n">${ar(i+1)}</span>`:''}<table><tr><th class="e"></th><th>آحاد</th><th>عشرات</th></tr>
+  <tr class="sc"><td class="sg"></td><td>${s1}</td><td>${s2}</td></tr>
+  <tr><td class="sg"></td><td>${oA}</td><td>${tA}</td></tr>
+  <tr><td class="sg">${q.op==='add'?'+':'−'}</td><td>${ar(O(q.b))}</td><td>${q.b>=10?ar(T(q.b)):''}</td></tr>
+  <tr class="r"><td class="sg"></td><td>${K(ar(O(r)))}</td><td>${T(r)?K(ar(T(r))):''}</td></tr></table></div>`};
+ return `<div class="ws" style="--c:${c}px">
+ <div class="wh"><div class="r">المادة: الرياضيات<br>الصف: الثاني الابتدائي</div><div class="c"><b>تدريب${key?' (الحلول)':''}</b><span>${opName}${rgName}</span></div><div class="l">المعلم: أ. محمد مشعل العنزي</div></div>
+ <div class="wi"><span>اسم الطالب: ....................................................</span><span>الشعبة: (&nbsp;&nbsp;&nbsp;&nbsp;)</span><span class="dg">الدرجة: <i></i> / ${ar(n)}</span></div>
+ <div class="wq">أجد الناتج${OPT.w.rg!=='no'?' (أعيد التجميع عند الحاجة، وأكتب ذلك في المربعات المنقّطة)':''}</div>
+ <div class="wg" style="grid-template-columns:repeat(${cols},auto)">${WS.map(box).join('')}</div>
+ <div class="wf"><span>مدرسة هشام بن عبدالملك الابتدائية</span><span>إعداد المعلم: أ. محمد مشعل العنزي</span></div>
+ </div>`}
+function drawWS(){$('wPrev').innerHTML=wsHTML(OPT.w.key==1);const w=$('wPaper').clientWidth,full=794;$('wPrev').firstElementChild.style.setProperty('--z',Math.min(1,(w-4)/full))}
+window.addEventListener('resize',()=>{if(!$('s-sheet').hidden)drawWS()});
+$('wNew').onclick=newWS;
+let dl=null;try{claude.use('downloads').then(d=>{dl=d}).catch(()=>{})}catch(e){}
+$('wPrint').onclick=async()=>{
+ const key=OPT.w.key==1,body=wsHTML(key);
+ if(dl){const html=`<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ورقة تدريب</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&display=swap" rel="stylesheet"><style>body{margin:0}${$('wsCss').textContent}</style></head><body>${body}<script>document.fonts.ready.then(()=>setTimeout(()=>print(),400))<\/script></body></html>`;
+  try{await dl.save({filename:`ورقة تدريب${key?' - الحلول':''}.html`,data:new Blob([html],{type:'text/html'})});$('wMsg').textContent='افتح الملف بعد تحميله وستظهر نافذة الطباعة';$('wMsg').className='fb ok'}catch(e){$('wMsg').textContent='لم يكتمل التحميل';$('wMsg').className='fb no'}return}
+ const pa=$('printArea');pa.innerHTML=body;pa.hidden=false;
+ try{window.print()}catch(e){}
+ setTimeout(()=>{pa.hidden=true;pa.innerHTML=''},800)};
+
+dNewSet();newWS();route();
+}
+</script>
+</body>
+</html>
