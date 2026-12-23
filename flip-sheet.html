@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ورقة عمل: أطرح ثم أحوّل إلى جمع</title>
+<meta name="claude:search" content="مولّد ورقة عمل للصف الثاني: مسائل طرح رأسية يحلّها الطالب ثم يحوّل كل مسألة إلى مسألة جمع في جدول فارغ بجانبها. يختار المعلم عدد المسائل من ١ إلى ١٢، ويطبع الورقة على A4 مع نسخة الحلول.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f8f7,#0d1918);--card:light-dark(#fff,#142a28);--ink:light-dark(#0f2e2b,#e4f2f0);--mut:light-dark(#4f6c69,#9dbbb7);--line:light-dark(#d3e4e1,#2a4744);--teal:#009688;--teal2:light-dark(#00796b,#4db6ac);--org:#f28c28;--soft:light-dark(#e6f4f2,#1b3633)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Tajawal,Tahoma,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding:0 16px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:0;padding:0 16px;font-weight:800}
+button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.b1{background:var(--teal);color:#fff}.b2{background:var(--soft);color:var(--teal2)}.b3{background:var(--org);color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pf{background:#00695c;color:#fff;font-family:Tajawal,Tahoma,sans-serif;direction:rtl;flex:none;position:relative;z-index:15}
+.pf *{box-sizing:border-box}
+.pf .in{max-width:1240px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pf-home{display:flex;align-items:center;gap:8px;background:#ffb300;color:#3a2800;text-decoration:none;font-weight:900;font-size:19px;border-radius:16px;padding:6px 16px 6px 12px;min-height:48px;box-shadow:0 3px 0 #b37d00;transition:transform .12s}
+.pf-home:hover{transform:translateY(-2px)}
+.pf-home svg{width:30px;height:30px}
+.pf-t{display:flex;flex-direction:column;line-height:1.25;margin-inline-end:auto}
+.pf-t b{font-size:20px;font-weight:900}.pf-t span{font-size:13px;opacity:.9}
+.pf-l{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center}
+.pf-l a{flex:none;color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:5px 13px;background:rgba(255,255,255,.14);border:2px solid transparent}
+.pf-l a:hover{border-color:rgba(255,255,255,.6)}
+.pf-l a[aria-current]{background:#fff;color:#00695c}
+@media(max-width:700px){.pf-l{width:100%}.pf-home{font-size:17px}}
+@media print{.pf{display:none!important}}
+</style><div class="pf"><div class="in">
+<a class="pf-home" href="index.html#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 4l12 11" fill="none" stroke="#3a2800" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v14h6v-8h4v8h6V13" fill="#fff" stroke="#3a2800" stroke-width="3" stroke-linejoin="round"/></svg>المنصة</a>
+<div class="pf-t"><b>منصة تدريب الرياضيات</b><span>الصف الثاني · معلّم المادة: أ. محمد مشعل العنزي</span></div>
+<nav class="pf-l" aria-label="الدروس"><a href="lesson-6-3.html">٦-٣ بدون إعادة تجميع</a><a href="lesson-6-4.html">٦-٤ بإعادة التجميع</a><a href="lesson-6-7.html">٦-٧ عددان من رقمين</a><a href="lesson-6-8.html">٦-٨ التحقق من الطرح</a><a href="lesson-6-9.html">٦-٩ تقدير ناتج الطرح</a><a href="regroup.html">لوحة التجميع</a></nav>
+</div></div>
+
+
+<style>
+.head{padding:20px 0 8px}
+.head h1{font-size:clamp(28px,5vw,44px);font-weight:900;line-height:1.1;margin:0 0 6px}
+.head p{margin:0;color:var(--mut)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end}
+.opt>span{display:block;font-weight:800;font-size:15px;color:var(--mut);margin-bottom:4px}
+.seg{display:flex;flex-wrap:wrap;gap:5px}
+.seg button{background:var(--soft);color:var(--ink);min-width:44px;padding:0 10px}
+.seg button.on{background:var(--teal);color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+#msg{color:var(--mut);font-size:15px;min-height:1.4em}
+.prev{background:#fff;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.15);overflow:hidden;margin:10px auto 40px}
+</style>
+<div class="wrap">
+ <div class="head"><h1>ورقة عمل: أطرح، ثم أحوّل المسألة إلى جمع</h1><p>يحلّ الطالب مسألة الطرح، ثم يكتبها مسألة جمع في الجدول المجاور ليتحقّق أن الطرح عكس الجمع.</p></div>
+ <div class="panel">
+  <div class="opt"><span>عدد المسائل</span><div class="seg" id="sN"></div></div>
+  <div class="opt"><span>إعادة التجميع في الطرح</span><div class="seg" id="sR"><button data-v="mix" class="on">مختلط</button><button data-v="yes">مع إعادة تجميع</button><button data-v="no">بدون</button></div></div>
+  <div class="opt"><span>النسخة</span><div class="seg" id="sK"><button data-v="0" class="on">للطالب</button><button data-v="1">الحلول</button></div></div>
+  <div class="acts"><button class="b3" id="bNew">مسائل جديدة</button><button class="b1" id="bPrint">طباعة الورقة</button></div>
+  <div id="msg"></div>
+ </div>
+ <div class="prev" id="prev"><div id="paper"></div></div>
+</div>
+
+<style id="wsCss">
+.ws{font-family:Tajawal,Tahoma,sans-serif;direction:rtl;color:#000;background:#fff;width:210mm;height:296mm;padding:9mm 11mm;display:flex;flex-direction:column;box-sizing:border-box;line-height:1.35}
+.ws .wh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:3px double #000;padding-bottom:5px}
+.ws .wh .c{text-align:center}.ws .wh .c b{display:block;font-size:30px;font-weight:900;line-height:1.1}.ws .wh .c span{font-size:15px;font-weight:700}
+.ws .wh .r,.ws .wh .l{font-weight:800;font-size:14px}.ws .wh .l{text-align:left}
+.ws .wi{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0 5px;font-weight:800;font-size:15px}
+.ws .dg i{display:inline-block;width:46px;height:30px;border:2px solid #000;border-radius:6px;vertical-align:middle}
+.ws .wq{font-size:15px;font-weight:800;background:#eee;padding:2px 10px;border-right:6px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ws .wg{flex:1;display:grid;gap:5mm 4mm;align-content:space-evenly;justify-content:center;padding:3mm 0}
+.ws .it{border:2.5px solid #000;border-radius:14px;padding:calc(var(--c)*.12) calc(var(--c)*.14);display:flex;align-items:center;gap:calc(var(--c)*.12);position:relative}
+.ws .it .n{position:absolute;top:-2px;right:-2px;background:#000;color:#fff;border-radius:0 12px 0 10px;padding:0 9px;font-weight:900;font-size:calc(var(--c)*.22 + 4px);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ws figure{margin:0;display:flex;flex-direction:column;align-items:center}
+.ws figcaption{font-weight:800;font-size:calc(var(--c)*.17 + 5px);margin-top:2px}
+.ws .arw{display:flex;flex-direction:column;align-items:center}
+.ws .arw svg{width:calc(var(--c)*.55);height:calc(var(--c)*.55)}
+.ws table{border-collapse:collapse;font-weight:900}
+.ws td,.ws th{border:2px solid #000;width:var(--c);height:calc(var(--c)*.86);text-align:center;padding:0;font-size:calc(var(--c)*.64);line-height:1}
+.ws th{font-size:calc(var(--c)*.17 + 3px);height:calc(var(--c)*.32);background:#e6e6e6;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ws .add th{background:#dfe8f8}
+.ws .e,.ws .sg{border:0;background:none;width:calc(var(--c)*.42)}
+.ws th.e{background:none!important;border:0!important}
+.ws tr.sc td{border:1.5px dashed #888;height:calc(var(--c)*.42);font-size:calc(var(--c)*.3)}.ws tr.sc td.sg{border:0}
+.ws tr.r td{border-top:4px solid #000}
+.ws .k{color:#777}
+.ws .xx{position:relative;display:inline-block;padding:0 .08em}
+.ws .xx::after{content:"";position:absolute;inset:0 -.05em;background:linear-gradient(to bottom right,transparent calc(50% - 2px),#777 calc(50% - 2px) calc(50% + 2px),transparent calc(50% + 2px))}
+.ws .wf{display:flex;justify-content:space-between;font-size:12px;font-weight:700;border-top:1.5px solid #000;padding-top:3px}
+@page{size:A4;margin:0}
+</style>
+<style>@media print{body>*:not(#printArea){display:none!important}#printArea{display:block!important}body{background:#fff}}</style>
+<div id="printArea" hidden></div>
+
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).replace(/\d/g,d=>AR[d]);
+const $=i=>document.getElementById(i);
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const T=n=>Math.floor(n/10),O=n=>n%10;
+const S={n:6,rg:'mix',key:false,qs:[]};
+$('sN').innerHTML=Array.from({length:12},(_,i)=>`<button data-v="${i+1}"${i+1===S.n?' class="on"':''}>${ar(i+1)}</button>`).join('');
+function seg(id,cb){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));cb(b.dataset.v)})}
+function gen1(want){for(;;){const at=rnd(2,9),bt=rnd(1,at-1),ao=rnd(0,9);let bo;if(want){if(ao>8)continue;bo=rnd(ao+1,9)}else bo=rnd(0,ao);
+ const one=Math.random()<.2,b=one?bo:bt*10+bo,a=at*10+ao;if(b>=1&&a-b>=10)return [a,b]}}
+function gen(){const seen=new Set();S.qs=Array.from({length:S.n},(_,i)=>{let q;do{q=gen1(S.rg==='mix'?i%3!==2:S.rg==='yes')}while(seen.has(q.join()));seen.add(q.join());return q});
+ if(S.rg==='mix')S.qs.sort(()=>Math.random()-.5);draw()}
+function layout(n){const cols=n<=3?1:n<=8?2:3,rows=Math.ceil(n/cols);const c=Math.min(n===1?135:104,Math.floor(690/cols/6.3),Math.floor(840/rows/4.7));return [cols,c]}
+function wsHTML(key){
+ const n=S.qs.length,[cols,c]=layout(n),K=x=>key?`<span class="k">${x}</span>`:'';
+ const item=([a,b],i)=>{const r=a-b,nr=O(b)>O(a),c1=O(r)+O(b)>=10;
+  const sub=`<table><tr><th class="e"></th><th>آحاد</th><th>عشرات</th></tr>
+   <tr class="sc"><td class="sg"></td><td>${key&&nr?K(ar(O(a)+10)):''}</td><td>${key&&nr?K(ar(T(a)-1)):''}</td></tr>
+   <tr><td class="sg"></td><td>${key&&nr?`<span class="xx">${ar(O(a))}</span>`:ar(O(a))}</td><td>${key&&nr?`<span class="xx">${ar(T(a))}</span>`:ar(T(a))}</td></tr>
+   <tr><td class="sg">−</td><td>${ar(O(b))}</td><td>${b>=10?ar(T(b)):''}</td></tr>
+   <tr class="r"><td class="sg"></td><td>${K(ar(O(r)))}</td><td>${T(r)?K(ar(T(r))):''}</td></tr></table>`;
+  const add=`<table class="add"><tr><th class="e"></th><th>آحاد</th><th>عشرات</th></tr>
+   <tr class="sc"><td class="sg"></td><td></td><td>${key&&c1?K(ar(1)):''}</td></tr>
+   <tr><td class="sg"></td><td>${K(ar(O(r)))}</td><td>${T(r)?K(ar(T(r))):''}</td></tr>
+   <tr><td class="sg">+</td><td>${K(ar(O(b)))}</td><td>${b>=10?K(ar(T(b))):''}</td></tr>
+   <tr class="r"><td class="sg"></td><td>${K(ar(O(a)))}</td><td>${K(ar(T(a)))}</td></tr></table>`;
+  return `<div class="it">${n>1?`<span class="n">${ar(i+1)}</span>`:''}<figure>${sub}<figcaption>أطرح</figcaption></figure>
+   <div class="arw"><svg viewBox="0 0 48 48"><path d="M38 18A15 15 0 0 0 11 13" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round"/><path d="M10 4v10h10" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 30a15 15 0 0 0 27 5" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round"/><path d="M38 44V34H28" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+   <figure>${add}<figcaption>أحوّلها إلى جمع</figcaption></figure></div>`};
+ return `<div class="ws" style="--c:${c}px">
+ <div class="wh"><div class="r">المادة: الرياضيات<br>الصف: الثاني الابتدائي</div><div class="c"><b>تدريب${key?' (الحلول)':''}</b><span>الطرح عكس الجمع</span></div><div class="l">المعلم: أ. محمد مشعل العنزي</div></div>
+ <div class="wi"><span>اسم الطالب: ................................................</span><span>الشعبة: (&nbsp;&nbsp;&nbsp;&nbsp;)</span><span class="dg">الدرجة: <i></i> / ${ar(n)}</span></div>
+ <div class="wq">أجد ناتج الطرح، ثمّ أكتب الناتج والعدد المطروح في جدول الجمع وأجمعهما؛ يجب أن أحصل على العدد الأول.</div>
+ <div class="wg" style="grid-template-columns:repeat(${cols},auto)">${S.qs.map(item).join('')}</div>
+ <div class="wf"><span>مدرسة هشام بن عبدالملك الابتدائية</span><span>منصة تدريب الرياضيات</span></div></div>`}
+function draw(){$('paper').innerHTML=wsHTML(S.key);fit()}
+function fit(){const box=$('prev'),ws=$('paper').firstElementChild;if(!ws)return;const w=Math.min(box.parentElement.clientWidth-32,794),sc=w/794;
+ ws.style.transform=`scale(${sc})`;ws.style.transformOrigin='top right';box.style.width=w+'px';box.style.height=ws.offsetHeight*sc+'px'}
+new ResizeObserver(fit).observe(document.querySelector('.wrap'));
+seg('sN',v=>{S.n=+v;gen()});seg('sR',v=>{S.rg=v;gen()});seg('sK',v=>{S.key=v==='1';draw()});
+$('bNew').onclick=gen;
+let dl=null;try{claude.use('downloads').then(d=>{dl=d}).catch(()=>{})}catch(e){}
+$('bPrint').onclick=async()=>{const body=wsHTML(S.key);
+ if(dl){const html=`<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ورقة عمل - الطرح عكس الجمع</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&display=swap" rel="stylesheet"><style>body{margin:0}${$('wsCss').textContent}</style></head><body>${body}<script>document.fonts.ready.then(()=>setTimeout(()=>print(),400))<\/script></body></html>`;
+  try{await dl.save({filename:`ورقة عمل الطرح عكس الجمع${S.key?' - الحلول':''}.html`,data:new Blob([html],{type:'text/html'})});$('msg').textContent='تم تحميل الورقة. افتح الملف وستظهر نافذة الطباعة.'}catch(e){$('msg').textContent='لم يكتمل التحميل، حاول مرة أخرى.'}return}
+ const pa=$('printArea');pa.innerHTML=body;pa.hidden=false;try{window.print()}catch(e){}setTimeout(()=>{pa.hidden=true;pa.innerHTML=''},800)};
+gen();
+}
+</script>
+</body>
+</html>

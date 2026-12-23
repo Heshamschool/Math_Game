@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الجمع والطرح بإعادة التجميع</title>
+<meta name="claude:search" content="لوحة منازل تفاعلية للصف الثاني للجمع والطرح بإعادة التجميع: يسحب الطالب عمود عشرة إلى الآحاد فينفكّ إلى عشرة مكعبات، أو يجمع عشرة آحاد في عمود، ثم يكتب الناتج في جدول المنازل. فيها شرح صامت متحرك يحل المسألة دون كلام، ومسائل جديدة متجددة. واجهة عربية فيروزية تملأ الشاشة للسبورة واللمس.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3faf9,#0f1f1d);--card:light-dark(#fff,#18302d);--ink:light-dark(#13302c,#e6f4f1);--mute:light-dark(#5b7671,#9dbab5);--teal:#00897b;--soft:light-dark(#e3f3f0,#1f3b37);--ones:light-dark(#d9f0d3,#24452a);--tens:light-dark(#fde2bf,#4d3618);--rod:#f08a24;--rodD:#b85c0a;--bb:#8e5bd6;--bbD:#5b35a0;--new:#3fa7d6;--newD:#1f6f94;--grp:#2bb673;--grpD:#17784a;--ok:#2e9d4a;--red:#e53935;--amber:#ffb300;--line:light-dark(#1d2b29,#c9dcd8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Tajawal,Tahoma,sans-serif;-webkit-user-select:none;user-select:none;height:100dvh;display:flex;flex-direction:column;overflow:hidden;--u:clamp(20px,4.2vh,40px)}
+@media(max-width:800px),(max-height:520px){body{height:auto;min-height:100dvh;overflow:auto;--u:clamp(18px,5.2vw,30px)}}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;min-height:44px;padding:6px 16px;font-weight:800}
+button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pf{background:#00695c;color:#fff;font-family:Tajawal,Tahoma,sans-serif;direction:rtl;flex:none;position:relative;z-index:15}
+.pf *{box-sizing:border-box}
+.pf .in{max-width:1240px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pf-home{display:flex;align-items:center;gap:8px;background:#ffb300;color:#3a2800;text-decoration:none;font-weight:900;font-size:19px;border-radius:16px;padding:6px 16px 6px 12px;min-height:48px;box-shadow:0 3px 0 #b37d00;transition:transform .12s}
+.pf-home:hover{transform:translateY(-2px)}
+.pf-home svg{width:30px;height:30px}
+.pf-t{display:flex;flex-direction:column;line-height:1.25;margin-inline-end:auto}
+.pf-t b{font-size:20px;font-weight:900}.pf-t span{font-size:13px;opacity:.9}
+.pf-l{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center}
+.pf-l a{flex:none;color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:5px 13px;background:rgba(255,255,255,.14);border:2px solid transparent}
+.pf-l a:hover{border-color:rgba(255,255,255,.6)}
+.pf-l a[aria-current]{background:#fff;color:#00695c}
+@media(max-width:700px){.pf-l{width:100%}.pf-home{font-size:17px}}
+@media print{.pf{display:none!important}}
+</style><div class="pf"><div class="in">
+<a class="pf-home" href="index.html#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 4l12 11" fill="none" stroke="#3a2800" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v14h6v-8h4v8h6V13" fill="#fff" stroke="#3a2800" stroke-width="3" stroke-linejoin="round"/></svg>المنصة</a>
+<div class="pf-t"><b>منصة تدريب الرياضيات</b><span>الصف الثاني · معلّم المادة: أ. محمد مشعل العنزي</span></div>
+<nav class="pf-l" aria-label="الدروس"><a href="lesson-6-3.html">٦-٣ بدون إعادة تجميع</a><a href="lesson-6-4.html">٦-٤ بإعادة التجميع</a><a href="lesson-6-7.html">٦-٧ عددان من رقمين</a><a href="lesson-6-8.html">٦-٨ التحقق من الطرح</a><a href="lesson-6-9.html">٦-٩ تقدير ناتج الطرح</a><a href="regroup.html" aria-current="page">لوحة التجميع</a></nav>
+</div></div>
+
+
+<style>
+header{background:var(--teal);color:#fff;padding:6px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;flex:none}
+header h1{margin:0;font-size:clamp(20px,2.6vw,30px);font-weight:900;line-height:1.1}
+.mode{display:flex;background:rgba(0,0,0,.18);border-radius:14px;padding:3px}
+.mode button{background:transparent;color:#fff;min-height:38px;padding:2px 18px;font-size:18px}
+.mode button[aria-pressed=true]{background:#fff;color:var(--teal)}
+.tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tools button{background:rgba(255,255,255,.18);color:#fff;min-height:38px;padding:2px 12px}
+.tools .demo{background:var(--amber);color:#3a2800}
+.tools .fs{background:#fff;color:var(--teal)}
+.tools input{width:56px;font:inherit;font-size:18px;text-align:center;border-radius:10px;border:0;padding:2px;min-height:38px}
+.tools label{display:flex;align-items:center;gap:5px;font-weight:800}
+.teach[hidden]{display:none}
+.spd{display:flex;align-items:center;gap:3px;background:rgba(0,0,0,.18);border-radius:14px;padding:3px 3px 3px 8px;font-weight:800}
+.spd span{padding:0 6px}
+.spd button{background:transparent;color:#fff;min-height:34px;padding:0 12px;font-size:16px}
+.spd button[aria-pressed=true]{background:#fff;color:var(--teal)}
+.say{flex:none;margin:8px 12px 0;background:var(--card);border-radius:16px;padding:6px 18px;font-size:clamp(17px,2.3vw,27px);font-weight:900;text-align:center;border:4px solid var(--teal);min-height:2.1em;display:flex;align-items:center;justify-content:center;gap:12px}
+.say.warn{border-color:var(--amber);background:light-dark(#fff7dc,#3b3415)}.say.good{border-color:var(--ok);color:var(--ok)}.say.bad{border-color:var(--red);color:var(--red)}
+.say.silent{border-color:var(--amber);border-style:dashed;color:var(--mute)}
+.say button{background:var(--teal);color:#fff;min-height:40px;font-size:18px}
+</style>
+<header>
+ <h1>إعادة التجميع</h1>
+ <div class="mode" role="group"><button id="mAdd" aria-pressed="false">الجمع +</button><button id="mSub" aria-pressed="true">الطرح −</button></div>
+ <div class="spd" role="group" aria-label="السرعة"><span>السرعة</span><button data-sp="2.2">بطيء</button><button data-sp="1.3">متوسط</button><button data-sp="0.6">سريع</button></div>
+ <div class="tools">
+  <button class="demo" id="bDemo">شرح صامت</button>
+  <button id="bNew">مسألة جديدة</button>
+  <span class="teach" id="teach"><label><input id="iA" inputmode="numeric"> <span id="opL">−</span> <input id="iB" inputmode="numeric"></label></span>
+  <button class="teach" id="bGo">اعرض</button>
+  <button class="fs" id="bFs">ملء الشاشة</button>
+ </div>
+</header>
+<div class="say" id="say"></div>
+
+<style>
+.stage{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.25fr);gap:12px;padding:10px 12px;position:relative}
+.stage.lock::after{content:"";position:absolute;inset:0;z-index:5}
+.zone{display:flex;flex-direction:column;border:4px solid var(--line);border-radius:20px;overflow:hidden;transition:box-shadow .15s;min-height:0}
+.zone.hot{box-shadow:0 0 0 7px var(--amber)}
+#zO{background:var(--ones)}#zT{background:var(--tens)}
+.zone .hd{text-align:center;font-weight:900;font-size:clamp(20px,2.4vw,28px);padding:4px;border-bottom:4px solid var(--line);display:flex;justify-content:center;gap:14px;align-items:baseline}
+.zone .hd b{font-size:1.3em}
+.zone .hd b.over{color:var(--red)}
+.pile{flex:1;min-height:0;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center}
+#pO{display:grid;grid-template-columns:repeat(5,var(--u));gap:calc(var(--u)*.22);justify-content:center;align-content:center}
+.hint{padding:2px 8px 6px;text-align:center;font-size:14px;font-weight:700;color:var(--mute)}
+.rod{width:var(--u);height:calc(var(--u)*6.4);border-radius:6px;background:var(--rod) linear-gradient(to bottom,transparent calc(100% - 3px),var(--rodD) calc(100% - 3px)) 0 0/100% 10%;border:3px solid var(--rodD);cursor:grab;touch-action:none;transition:transform .15s}
+.unit{width:var(--u);height:var(--u);border-radius:6px;background:var(--rod);border:3px solid var(--rodD);cursor:grab;touch-action:none}
+.rod.b,.unit.b{background-color:var(--bb);border-color:var(--bbD)}
+.unit.n{background:var(--new);border-color:var(--newD)}
+.rod.g{background-color:var(--grp);border-color:var(--grpD)}
+.glow{box-shadow:0 0 0 4px var(--amber)}
+.pile .rod:hover,.pile .unit:hover{transform:scale(1.06)}
+.pop{animation:pop calc(.5s*var(--sp,1.3)) both}@keyframes pop{from{transform:scale(0) rotate(-30deg)}}
+.grow{animation:grow calc(.6s*var(--sp,1.3)) both}@keyframes grow{from{transform:scaleY(.1)}}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.ghost-drag{position:fixed;pointer-events:none;z-index:50;opacity:.92;box-shadow:0 8px 20px rgba(0,0,0,.35);margin:0}
+.fly{transition:transform .7s cubic-bezier(.4,.1,.3,1)}
+.dragging{opacity:.25}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:0 10px}
+table.pv{border-collapse:collapse;font-weight:900;font-size:clamp(44px,9vh,96px);line-height:1}
+table.pv td,table.pv th{border:4px solid var(--line);width:1.6em;height:1.35em;text-align:center;padding:0;background:var(--card)}
+table.pv th{font-size:clamp(15px,2.2vh,22px);height:1.9em}table.pv th.o{background:var(--ones)}table.pv th.t{background:var(--tens)}
+table.pv .e,table.pv .sg{border:0;width:.9em;background:transparent}
+table.pv tr.scr td{border:0;height:.85em;font-size:.6em;color:var(--red);background:transparent}
+table.pv tr.r td{border-top:7px solid var(--line)}
+.cell{width:100%;height:100%;min-height:1.3em;font-size:1em;line-height:1;padding:0;border-radius:0;background:transparent;color:var(--teal);display:flex;align-items:center;justify-content:center}
+.cell.act{background:light-dark(#fff3c4,#4a4214)}
+.cell.ok{color:var(--ok)}.cell.no{color:var(--red)}
+.x{position:relative;display:inline-block;padding:0 .12em}
+.x::after{content:"";position:absolute;inset:-.02em -.06em;background:linear-gradient(to bottom right,transparent calc(50% - 3px),var(--red) calc(50% - 3px) calc(50% + 3px),transparent calc(50% + 3px))}
+.legend{display:flex;flex-direction:column;gap:3px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:16px;height:16px;border-radius:3px;vertical-align:middle;margin-inline-end:6px}
+@media(max-width:800px){.stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.center{grid-column:1/-1;order:-1}table.pv{font-size:clamp(34px,11vw,56px)}}
+</style>
+<div class="stage" id="stage">
+ <div class="zone" id="zO"><div class="hd">آحاد <b id="cO"></b></div><div class="pile" id="pO"></div><div class="hint" id="hO"></div></div>
+ <div class="center"><div id="tbl"></div><div class="legend" id="legend"></div></div>
+ <div class="zone" id="zT"><div class="hd">عشرات <b id="cT"></b></div><div class="pile" id="pT"></div><div class="hint" id="hT"></div></div>
+</div>
+
+<style>
+.low{flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;padding:0 12px 10px;align-items:stretch}
+.bin{background:var(--card);border:4px dashed var(--red);border-radius:18px;min-height:calc(var(--u)*2.4);padding:6px 12px;transition:box-shadow .15s;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bin[hidden]{display:none}
+.bin.hot{box-shadow:0 0 0 6px var(--amber)}
+.bin .hd{font-weight:900;font-size:17px;color:var(--red);display:flex;flex-direction:column}
+.bin .hd span+span{font-size:15px}
+.bin .in{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end;flex:1}
+.bin .rod{height:calc(var(--u)*1.9);width:calc(var(--u)*.55);cursor:default;opacity:.45;border-width:2px}
+.bin .unit{width:calc(var(--u)*.55);height:calc(var(--u)*.55);cursor:default;opacity:.45;border-width:2px}
+.addnote{background:var(--card);border-radius:18px;padding:6px 14px;display:flex;align-items:center;font-weight:800;color:var(--mute);border:3px solid var(--soft)}
+.addnote[hidden]{display:none}
+.kp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;background:var(--card);border-radius:18px;padding:6px}
+.kp button{background:var(--soft);color:var(--ink);min-height:38px;min-width:42px;padding:0 6px;font-size:22px;font-weight:900}
+.kp .del{font-size:15px}
+.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;align-content:center}
+.side button{background:var(--soft);color:var(--ink);min-height:38px;font-size:15px;padding:2px 10px}
+@media(max-width:1000px){.low{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.low>:first-child{grid-column:1/-1}}
+@media(max-width:560px){.low{grid-template-columns:minmax(0,1fr)}}
+.conf{position:fixed;top:-20px;width:12px;height:18px;z-index:60;animation:fall 2.6s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+<div class="low">
+ <div class="bin" id="bin"><div class="hd"><span>سلة الطرح: اسحب إليها ما تطرحه</span><span id="taken"></span></div><div class="in" id="pBin"></div></div>
+ <div class="addnote" id="addnote" hidden>عدّ القطع في كل خانة. إذا صار في الآحاد ١٠ أو أكثر، اسحب مربعًا إلى العشرات.</div>
+ <div class="kp" id="kp"></div>
+ <div class="side">
+  <button id="bBreak">فكّ عشرة</button>
+  <button id="bJoin">جمّع ١٠ آحاد</button>
+  <button id="bUndo">تراجع</button>
+  <button id="bReset">من جديد</button>
+ </div>
+</div>
+
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).replace(/\d/g,d=>AR[d]),en=s=>String(s).replace(/[٠-٩]/g,d=>AR.indexOf(d));
+const $=id=>document.getElementById(id);
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const T=n=>Math.floor(n/10),O=n=>n%10;
+const tw=n=>n===1?'عشرة واحدة':ar(n)+' عشرات',ow=n=>ar(n)+(n>10?' آحادًا':' آحاد');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const W=ms=>wait(Math.round(ms*F));
+let M='sub',P,S,H=[],fresh={o:0,t:0},DEMO=false,BUSY=false,act=null,demoId=0,F=1.3;
+try{F=+localStorage.getItem('rgSpeed')||1.3}catch(e){}
+function setSpeed(v){F=v;document.body.style.setProperty('--sp',v);document.querySelectorAll('.spd button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.sp===v));try{localStorage.setItem('rgSpeed',v)}catch(e){}}
+const qs=new URLSearchParams(location.search);
+const TEACH=location.hash.includes('teacher');
+let ac;
+function snd(k){if(DEMO)return;try{ac=ac||new AudioContext();const t=ac.currentTime,seq={ok:[660,880],bad:[200,160],brk:[520,620,720,820],join:[820,620],win:[523,659,784,1046]}[k];seq.forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.type=k==='bad'?'square':'triangle';g.gain.setValueAtTime(.12,t+i*.08);g.gain.exponentialRampToValueAtTime(.001,t+i*.08+.2);o.connect(g).connect(ac.destination);o.start(t+i*.08);o.stop(t+i*.08+.25)})}catch(e){}}
+function say(t,c){if(DEMO)return;const e=$('say');e.className='say '+(c||'');e.textContent=t}
+
+/* تحميل مسألة */
+function load(a,b){
+ P={a,b};act=null;
+ const tA=Array(T(a)).fill('a'),oA=Array(O(a)).fill('a');
+ S={T:M==='add'?tA.concat(Array(T(b)).fill('b')):tA,O:M==='add'?oA.concat(Array(O(b)).fill('b')):oA,tt:0,to:0,brk:0,jn:0,ans:{o:'',t:''},done:false};
+ H=[];fresh={o:0,t:0};$('iA').value=ar(a);$('iB').value=ar(b);$('opL').textContent=M==='add'?'+':'−';
+ intro();draw();
+}
+function intro(){
+ const {a,b}=P;
+ if(M==='sub')say(O(b)>O(a)?`عندي ${ow(O(a))} ولا تكفي لأطرح ${ow(O(b))}. اسحب عمود عشرة إلى خانة الآحاد لتفكّه.`:`الآحاد تكفي. اسحب ${ow(O(b))} إلى سلة الطرح.`,'');
+ else{const s=O(a)+O(b);say(s>=10?`اجمع الآحاد: عندك ${ow(s)}، أكثر من ٩! اسحب مربعًا إلى خانة العشرات لتجمع ١٠ آحاد في عشرة.`:`عندك ${ow(s)} فقط، لا نحتاج إلى إعادة تجميع. اكتب الناتج في الجدول.`,'')}
+}
+function save(){H.push(JSON.stringify(S))}
+
+/* الرسم */
+function draw(){
+ const n=S.T.length,m=S.O.length;
+ $('pT').innerHTML=S.T.map((k,i)=>`<div class="rod ${k}${i>=n-fresh.t?' grow':''}" data-k="t"></div>`).join('');
+ $('pO').innerHTML=S.O.map((k,i)=>`<div class="unit ${k}${i>=m-fresh.o?' pop':''}" data-k="o" style="animation-delay:${i>=m-fresh.o?Math.round((i-(m-fresh.o))*70*F):0}ms"></div>`).join('');
+ fresh={o:0,t:0};
+ $('cT').textContent=ar(n);$('cO').textContent=ar(m);$('cO').classList.toggle('over',m>=10&&M==='add');
+ $('pBin').innerHTML='<div class="rod"></div>'.repeat(S.tt)+'<div class="unit"></div>'.repeat(S.to);
+ $('taken').textContent=`طرحتُ ${ar(S.to)} من ${ar(O(P.b))} آحاد، و${ar(S.tt)} من ${ar(T(P.b))} عشرات`;
+ const {a,b}=P,r=M==='add'?a+b:a-b,br=S.brk>0;
+ let tA=ar(T(a)),oA=ar(O(a)),sc1='',sc2='';
+ if(M==='sub'&&br){tA=`<span class="x">${ar(T(a))}</span>`;oA=`<span class="x">${ar(O(a))}</span>`;sc1=ar(O(a)+10*S.brk);sc2=ar(T(a)-S.brk)}
+ if(M==='add'&&S.jn>0)sc2=ar(S.jn);
+ const cl=(k)=>`<button class="cell${act===k?' act':''}${S.ans[k+'c']?' '+S.ans[k+'c']:''}" data-c="${k}">${S.ans[k]===''?'':AR[S.ans[k]]}</button>`;
+ $('tbl').innerHTML=`<table class="pv"><tr><th class="e"></th><th class="o">آحاد</th><th class="t">عشرات</th></tr>
+ <tr class="scr"><td></td><td>${sc1}</td><td>${sc2}</td></tr>
+ <tr><td class="sg"></td><td>${oA}</td><td>${tA}</td></tr>
+ <tr><td class="sg">${M==='add'?'+':'−'}</td><td>${ar(O(b))}</td><td>${b>=10?ar(T(b)):''}</td></tr>
+ <tr class="r"><td class="sg"></td><td>${cl('o')}</td><td>${cl('t')}</td></tr></table>`;
+ $('legend').innerHTML=M==='add'
+  ?`<span><i style="background:var(--rod)"></i>قطع العدد ${ar(a)}</span><span><i style="background:var(--bb)"></i>قطع العدد ${ar(b)}</span><span><i style="background:var(--grp)"></i>عشرة جمعناها من ١٠ آحاد</span>`
+  :`<span><i style="background:var(--rod)"></i>القطع الأصلية</span><span><i style="background:var(--new)"></i>آحاد جاءت من فكّ عشرة</span>`;
+}
+
+/* العمليات */
+function breakTen(){
+ if(!S.T.length){say('لا توجد عشرات لفكّها','bad');snd('bad');return false}
+ save();S.T.pop();for(let i=0;i<10;i++)S.O.push('n');S.brk++;fresh.o=10;snd('brk');
+ if(M==='sub'){const need=O(P.b)-S.to;say(`أحسنت! فككت عشرة واحدة فصارت ١٠ آحاد. عندي الآن ${ow(S.O.length)}. اسحب ${ow(need)} إلى سلة الطرح.`,'good')}
+ else say(`فككت عشرة إلى ١٠ آحاد. في الجمع نحتاج غالبًا إلى العكس: جمع ١٠ آحاد في عشرة.`,'warn');
+ draw();return true}
+function joinTen(){
+ if(S.O.length<10){say(`أحتاج إلى ١٠ آحاد لأكوّن عشرة واحدة، وعندي ${ow(S.O.length)} فقط`,'warn');snd('bad');return false}
+ save();S.O.splice(0,10);S.T.push('g');fresh.t=1;if(M==='add')S.jn++;else S.brk=Math.max(0,S.brk-1);snd('join');
+ say(M==='add'?`أحسنت! جمعت ١٠ آحاد في عشرة، فصار عندي ${tw(S.T.length)} و${ow(S.O.length)}. اكتب الناتج في الجدول.`:`جمعت ١٠ آحاد فصارت عشرة واحدة. عندي الآن ${tw(S.T.length)} و${ow(S.O.length)}.`,'good');
+ draw();return true}
+function takeOne(){
+ if(M!=='sub')return false;const need=O(P.b);
+ if(S.to>=need){say(T(P.b)?`طرحت الآحاد كلها. الآن اطرح العشرات.`:'طرحت الآحاد كلها. اكتب الناتج.','warn');snd('bad');return false}
+ if(!S.O.length){say('لا توجد آحاد! اسحب عمود عشرة إلى خانة الآحاد لتفكّه.','warn');snd('bad');return false}
+ save();S.O.pop();S.to++;snd('ok');
+ if(S.to<need){const l=need-S.to;if(S.O.length<l)say(`بقي ${ow(l)} لأطرحها، وعندي ${ow(S.O.length)} فقط. لا تكفي! فكّ عشرة.`,'warn');else say(`طرحت ${ar(S.to)}، بقي ${ow(l)}.`,'')}
+ else say(T(P.b)?`ممتاز! طرحت الآحاد. الآن اسحب ${tw(T(P.b))} إلى سلة الطرح.`:'ممتاز! طرحت الآحاد. اكتب الناتج في الجدول.','good');
+ draw();return true}
+function takeTen(){
+ if(M!=='sub')return false;const need=T(P.b);
+ if(S.to<O(P.b)){say('ابدأ بطرح الآحاد أولًا، ثم العشرات.','warn');snd('bad');return false}
+ if(S.tt>=need){say(need?'طرحت العشرات المطلوبة كلها. اكتب الناتج.':'لا يوجد في العدد المطروح عشرات.','warn');snd('bad');return false}
+ if(!S.T.length){say('لا توجد عشرات.','bad');snd('bad');return false}
+ save();S.T.pop();S.tt++;snd('ok');
+ say(S.tt<need?`بقي ${tw(need-S.tt)} لأطرحها.`:`ممتاز! بقي ${tw(S.T.length)} و${ow(S.O.length)}. اكتب الناتج في الجدول.`,S.tt<need?'':'good');
+ draw();return true}
+
+/* كتابة الناتج */
+const KP=[1,2,3,4,5,6,7,8,9,0];
+$('kp').innerHTML=KP.map(d=>`<button data-d="${d}">${AR[d]}</button>`).join('')+'<button class="del" data-d="x">مسح</button>';
+function typeD(d){
+ if(S.done)return;
+ if(!act)act=S.ans.o===''?'o':'t';
+ if(d==='x'){S.ans[act]='';S.ans[act+'c']='';draw();return}
+ S.ans[act]=d;S.ans[act+'c']='';
+ if(act==='o')act='t';
+ draw();checkAns();
+}
+function checkAns(){
+ const r=M==='add'?P.a+P.b:P.a-P.b;
+ if(S.ans.o===''||(S.ans.t===''&&T(r)>0))return;
+ const okO=+S.ans.o===O(r),okT=T(r)===0?(S.ans.t===''||+S.ans.t===0):+S.ans.t===T(r);
+ S.ans.oc=okO?'ok':'no';S.ans.tc=okT?'ok':'no';
+ if(okO&&okT){S.done=true;act=null;draw();
+  say(`أحسنت! ${ar(P.a)} ${M==='add'?'+':'−'} ${ar(P.b)} = ${ar(r)}`,'good');snd('win');confetti();showNext()}
+ else{draw();snd('bad');
+  const pieces=M==='sub'?(S.to===O(P.b)&&S.tt===T(P.b)):(S.O.length<10);
+  say(pieces?'تحقّق مرة أخرى: عُدّ القطع الباقية في كل خانة.':(M==='sub'?'أكمل الطرح بالقطع أولًا، ثم اكتب الناتج.':'الآحاد ١٠ أو أكثر! جمّع ١٠ آحاد في عشرة أولًا.'),'bad')}
+}
+function showNext(){const e=$('say'),b=document.createElement('button');b.textContent='المسألة التالية';b.onclick=newQ;e.appendChild(b)}
+function confetti(){for(let i=0;i<60;i++){const d=document.createElement('div');d.className='conf';d.style.left=Math.random()*100+'vw';d.style.background=['#ffb300','#00897b','#e53935','#3fa7d6','#8e5bd6'][i%5];d.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),3600)}}
+$('kp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||DEMO)return;typeD(b.dataset.d==='x'?'x':+b.dataset.d)});
+$('tbl').addEventListener('click',e=>{const c=e.target.closest('.cell');if(!c||DEMO||S.done)return;act=c.dataset.c;draw()});
+document.addEventListener('keydown',e=>{if(DEMO||document.activeElement.tagName==='INPUT')return;const k=en(e.key);if(/^\d$/.test(k))typeD(+k);else if(e.key==='Backspace')typeD('x')});
+
+/* السحب */
+let D=null;
+const inRect=(el,x,y)=>{if(el.hidden)return false;const r=el.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom};
+function zoneAt(x,y){if(inRect($('bin'),x,y))return'bin';if(inRect($('zO'),x,y))return'o';if(inRect($('zT'),x,y))return't';return null}
+document.addEventListener('pointerdown',e=>{
+ const el=e.target.closest('#pT .rod,#pO .unit');if(!el||DEMO||BUSY)return;
+ e.preventDefault();const r=el.getBoundingClientRect();
+ const g=el.cloneNode();g.className=el.className.replace(/pop|grow/g,'')+' ghost-drag';Object.assign(g.style,{width:r.width+'px',height:r.height+'px',left:r.left+'px',top:r.top+'px',animation:'none'});
+ document.body.appendChild(g);el.classList.add('dragging');
+ D={el,g,k:el.dataset.k,dx:e.clientX-r.left,dy:e.clientY-r.top,x0:e.clientX,y0:e.clientY};
+});
+document.addEventListener('pointermove',e=>{if(!D)return;D.g.style.left=e.clientX-D.dx+'px';D.g.style.top=e.clientY-D.dy+'px';
+ const z=zoneAt(e.clientX,e.clientY);$('bin').classList.toggle('hot',z==='bin');$('zO').classList.toggle('hot',z==='o'&&D.k==='t');$('zT').classList.toggle('hot',z==='t'&&D.k==='o')});
+function endDrag(e){if(!D)return;const {g,el,k}=D;g.remove();el.classList.remove('dragging');['bin','zO','zT'].forEach(i=>$(i).classList.remove('hot'));
+ const z=zoneAt(e.clientX,e.clientY),moved=Math.hypot(e.clientX-D.x0,e.clientY-D.y0)>10;D=null;
+ if(!moved){say(k==='t'?'اسحب العمود إلى خانة الآحاد لتفكّه'+(M==='sub'?'، أو إلى سلة الطرح.':'.'):'اسحب المربع إلى خانة العشرات لتجمع ١٠ آحاد'+(M==='sub'?'، أو إلى سلة الطرح.':'.'),'');return}
+ let ok=true;
+ if(k==='t'&&z==='o')ok=breakTen();else if(k==='o'&&z==='t'){if(S.O.length>=10){calmJoin();return}ok=joinTen()}else if(z==='bin')ok=k==='o'?takeOne():takeTen();
+ if(!ok){const c=k==='t'?$('pT').lastElementChild:$('pO').lastElementChild;if(c){c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),400)}}
+}
+document.addEventListener('pointerup',endDrag);document.addEventListener('pointercancel',()=>{if(D){D.g.remove();D.el.classList.remove('dragging');D=null}});
+
+/* الشرح الصامت */
+function fly(els,dest,ms=700){
+ ms=Math.round(ms*F);
+ const d=dest.getBoundingClientRect(),cx=d.left+d.width/2,cy=d.top+d.height/2;
+ const gs=els.map(el=>{const r=el.getBoundingClientRect(),g=el.cloneNode();g.className=el.className.replace(/pop|grow|glow/g,'')+' ghost-drag fly';Object.assign(g.style,{width:r.width+'px',height:r.height+'px',left:r.left+'px',top:r.top+'px',animation:'none',transitionDuration:ms+'ms'});document.body.appendChild(g);el.style.visibility='hidden';return {g,dx:cx-(r.left+r.width/2),dy:cy-(r.top+r.height/2)}});
+ requestAnimationFrame(()=>requestAnimationFrame(()=>gs.forEach(({g,dx,dy})=>g.style.transform=`translate(${dx}px,${dy}px)`)));
+ return wait(ms+60).then(()=>gs.forEach(({g})=>g.remove()));
+}
+async function demo(){
+ const id=++demoId;load(P.a,P.b);DEMO=true;$('stage').classList.add('lock');
+ const e=$('say');e.className='say silent';e.innerHTML='<span>▶</span><span style="font-size:1.3em">'+ar(P.a)+(M==='add'?' + ':' − ')+ar(P.b)+'</span>';
+ const alive=()=>id===demoId;
+ await W(900);
+ const {a,b}=P,r=M==='add'?a+b:a-b;
+ if(M==='sub'){
+  if(O(b)>O(a)&&alive()){await fly([$('pT').lastElementChild],$('pO'));if(!alive())return;breakTen();await W(1100)}
+  for(let i=0;i<O(b)&&alive();i++){await fly([$('pO').lastElementChild],$('pBin'),420);if(!alive())return;takeOne();await W(120)}
+  for(let i=0;i<T(b)&&alive();i++){await fly([$('pT').lastElementChild],$('pBin'),520);if(!alive())return;takeTen();await W(150)}
+ }else{
+  if(S.O.length>=10&&alive()){const u=[...$('pO').children].slice(0,10);u.forEach(x=>x.classList.add('glow'));await W(1200);if(!alive())return;await fly(u,$('pT'),800);if(!alive())return;joinTen();await W(1100)}
+ }
+ if(!alive())return;
+ await W(600);S.ans.o=O(r);act='o';draw();await W(900);if(!alive())return;
+ if(T(r)){S.ans.t=T(r);act='t';draw();await W(700)}
+ if(!alive())return;
+ S.ans.oc=S.ans.tc='ok';act=null;S.done=true;draw();
+ DEMO=false;$('stage').classList.remove('lock');
+ e.className='say good';e.innerHTML='';const sp=document.createElement('span');sp.textContent=`${ar(a)} ${M==='add'?'+':'−'} ${ar(b)} = ${ar(r)}`;e.appendChild(sp);
+ const b1=document.createElement('button');b1.textContent='حاول بنفسك';b1.onclick=()=>load(P.a,P.b);e.appendChild(b1);
+ const b2=document.createElement('button');b2.textContent='أعد الشرح';b2.onclick=demo;b2.style.background='var(--amber)';b2.style.color='#3a2800';e.appendChild(b2);
+}
+function stopDemo(){demoId++;DEMO=false;BUSY=false;$('stage').classList.remove('lock');document.querySelectorAll('.ghost-drag').forEach(g=>g.remove())}
+
+/* مولّد المسائل */
+function genSub(){const at=rnd(2,9),ao=rnd(0,8),a=at*10+ao,bo=rnd(ao+1,9);return [a,Math.random()<.5?bo:rnd(1,at-1)*10+bo]}
+function genAdd(){for(;;){const ao=rnd(1,9),bo=rnd(Math.max(1,10-ao),9),at=rnd(1,7),bt=Math.random()<.4?0:rnd(1,8-at),a=at*10+ao,b=bt*10+bo;if(a+b<=99&&(Math.random()<.85?ao+bo>=10:true))return [a,b]}}
+function newQ(){stopDemo();const q=M==='add'?genAdd():genSub();load(q[0],q[1])}
+function setMode(m){stopDemo();M=m;$('mAdd').setAttribute('aria-pressed',m==='add');$('mSub').setAttribute('aria-pressed',m==='sub');
+ $('bin').hidden=m!=='sub';$('addnote').hidden=m!=='add';
+ $('hO').textContent=m==='add'?'اسحب مربعًا إلى العشرات لتجميع ١٠ آحاد':'اسحب مربعًا إلى العشرات لتجميع ١٠ آحاد';
+ $('hT').textContent='اسحب عمودًا إلى الآحاد لفكّه';
+ try{history.replaceState(null,'','#'+m+(TEACH?'-teacher':''))}catch(e){}
+ if(m==='add')load(36,27);else load(42,17)}
+$('mAdd').onclick=()=>setMode('add');$('mSub').onclick=()=>setMode('sub');
+$('bNew').onclick=newQ;$('bDemo').onclick=demo;
+$('bBreak').onclick=()=>{if(!DEMO&&!BUSY)breakTen()};$('bJoin').onclick=()=>{if(DEMO||BUSY)return;if(S.O.length>=10)calmJoin();else joinTen()};
+async function calmJoin(){const id=demoId;BUSY=true;const u=[...$('pO').children].slice(0,10);u.forEach(x=>x.classList.add('glow'));await W(500);if(id!==demoId)return;await fly(u,$('pT'),900);if(id!==demoId)return;BUSY=false;joinTen()}
+document.querySelectorAll('.spd button').forEach(b=>b.onclick=()=>setSpeed(+b.dataset.sp));setSpeed(F);
+$('bUndo').onclick=()=>{if(DEMO||!H.length)return;S=JSON.parse(H.pop());S.done=false;say('رجعت خطوة إلى الوراء.','');draw()};
+$('bReset').onclick=()=>{stopDemo();load(P.a,P.b)};
+$('bGo').onclick=()=>{const a=+en($('iA').value.trim()),b=+en($('iB').value.trim());
+ if(M==='sub'&&!(a>=10&&a<=99&&b>=1&&b<a)){say('اكتب عددًا من رقمين، والمطروح أصغر منه.','bad');return}
+ if(M==='add'&&!(a>=1&&b>=1&&a+b<=99)){say('اكتب عددين مجموعهما أقل من ١٠٠.','bad');return}
+ stopDemo();load(a,b)};
+$('bFs').onclick=()=>{try{const d=document,el=d.documentElement;if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}else{const r=(el.requestFullscreen||el.webkitRequestFullscreen).call(el);if(r&&r.catch)r.catch(()=>{$('bFs').hidden=true})}}catch(e){$('bFs').hidden=true}};
+document.querySelectorAll('.teach').forEach(x=>x.hidden=!TEACH);
+setMode(location.hash.includes('add')?'add':'sub');
+}
+</script>
+</body>
+</html>

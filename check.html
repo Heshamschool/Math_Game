@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تدريب التحقق: الطرح عكس الجمع</title>
+<meta name="claude:search" content="تدريب تفاعلي للصف الثاني يوضح أن الطرح عكس الجمع وكيف نتحقق من ناتج الطرح بالجمع. فيه شريط الكل والجزأين يُطرح منه جزء ثم يُرجَع بالجمع، وعائلة الحقائق، ولعبة المحقق التي يفحص فيها الطالب حلول زملائه ويصحح الخطأ. واجهة عربية فيروزية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f8f7,#0d1918);--card:light-dark(#fff,#142a28);--ink:light-dark(#0f2e2b,#e4f2f0);--mut:light-dark(#4f6c69,#9dbbb7);--line:light-dark(#d3e4e1,#2a4744);--teal:#009688;--teal2:light-dark(#00796b,#4db6ac);--org:#f28c28;--red:#d64541;--ok:#2e9e44;--blue:#1e6fd9;--grn:#20a464;--soft:light-dark(#e6f4f2,#1b3633)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0}
+.wrap{max-width:1240px;margin:auto;padding:0 16px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:0;padding:0 18px;font-weight:800}
+button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.b1{background:var(--teal);color:#fff}.b2{background:var(--soft);color:var(--teal2)}.b3{background:var(--org);color:#fff}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pf{background:#00695c;color:#fff;font-family:Tajawal,Tahoma,sans-serif;direction:rtl;flex:none;position:relative;z-index:15}
+.pf *{box-sizing:border-box}
+.pf .in{max-width:1240px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pf-home{display:flex;align-items:center;gap:8px;background:#ffb300;color:#3a2800;text-decoration:none;font-weight:900;font-size:19px;border-radius:16px;padding:6px 16px 6px 12px;min-height:48px;box-shadow:0 3px 0 #b37d00;transition:transform .12s}
+.pf-home:hover{transform:translateY(-2px)}
+.pf-home svg{width:30px;height:30px}
+.pf-t{display:flex;flex-direction:column;line-height:1.25;margin-inline-end:auto}
+.pf-t b{font-size:20px;font-weight:900}.pf-t span{font-size:13px;opacity:.9}
+.pf-l{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center}
+.pf-l a{flex:none;color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:5px 13px;background:rgba(255,255,255,.14);border:2px solid transparent}
+.pf-l a:hover{border-color:rgba(255,255,255,.6)}
+.pf-l a[aria-current]{background:#fff;color:#00695c}
+@media(max-width:700px){.pf-l{width:100%}.pf-home{font-size:17px}}
+@media print{.pf{display:none!important}}
+</style><div class="pf"><div class="in">
+<a class="pf-home" href="index.html#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 4l12 11" fill="none" stroke="#3a2800" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v14h6v-8h4v8h6V13" fill="#fff" stroke="#3a2800" stroke-width="3" stroke-linejoin="round"/></svg>المنصة</a>
+<div class="pf-t"><b>منصة تدريب الرياضيات</b><span>الصف الثاني · معلّم المادة: أ. محمد مشعل العنزي</span></div>
+<nav class="pf-l" aria-label="الدروس"><a href="lesson-6-3.html">٦-٣ بدون إعادة تجميع</a><a href="lesson-6-4.html">٦-٤ بإعادة التجميع</a><a href="lesson-6-7.html">٦-٧ عددان من رقمين</a><a href="lesson-6-8.html" aria-current="page">٦-٨ التحقق من الطرح</a><a href="lesson-6-9.html">٦-٩ تقدير ناتج الطرح</a><a href="regroup.html">لوحة التجميع</a></nav>
+</div></div>
+
+
+<style>
+header{background:var(--teal);color:#fff;padding:18px 0 0}
+header .tag{font-size:15px}
+header h1{font-size:clamp(32px,6vw,52px);font-weight:900;line-height:1.05;margin:14px 0 6px}
+header p{margin:0 0 14px;font-size:17px;opacity:.95}
+header nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+header nav a{flex:none;color:#fff;text-decoration:none;border-radius:14px 14px 0 0;padding:10px 18px;font-size:17px;font-weight:800;opacity:.88}
+header nav a:hover{background:var(--bg);color:var(--teal);opacity:1}
+</style>
+<header><div class="wrap">
+ <span class="tag">مدرسة هشام بن عبدالملك الابتدائية · الرياضيات · الصف الثاني · تدريب على الدرس ٦-٨</span>
+ <h1>الطرح عكس الجمع</h1>
+ <p>إذا أخذتُ جزءًا من العدد ثم أرجعته، أعود إلى العدد نفسه. لذلك أتحقّق من ناتج الطرح بالجمع.</p>
+ <nav><a href="#see">أشاهد وأجرّب</a><a href="#family">عائلة الحقائق</a><a href="#game">لعبة المحقّق</a><a href="lesson-6-8.html">العودة إلى الدرس ٦-٨</a></nav>
+</div></header>
+
+<style>
+section{padding:24px 0}
+.sh{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sh h2{font-size:clamp(24px,3.6vw,32px);font-weight:800}
+.sh .n{background:var(--org);color:#fff;font-weight:800;border-radius:10px;padding:2px 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.say{font-size:clamp(19px,2.5vw,26px);font-weight:900;text-align:center;border-radius:16px;padding:10px 16px;background:var(--soft);min-height:2.4em;display:flex;align-items:center;justify-content:center}
+.say.sub{background:light-dark(#e3eefe,#17284a);color:light-dark(#174a9c,#9cc3ff)}.say.add{background:light-dark(#dff5e6,#183a25);color:light-dark(#17663a,#8fe0ab)}
+/* شريط الكل والجزأين */
+.bm{position:relative;margin:30px 0 10px;padding-top:44px}
+.whole{position:absolute;top:0;inset-inline:0;height:36px;transition:width .9s cubic-bezier(.4,.1,.3,1);display:flex;flex-direction:column;align-items:center}
+.whole .br{width:100%;height:14px;border:4px solid var(--ink);border-bottom:0;border-radius:10px 10px 0 0;margin-top:auto}
+.whole b{font-size:22px;line-height:1;background:var(--card);padding:0 10px;position:relative;top:-6px}
+.bar{display:flex;height:84px;gap:0}
+.seg{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:clamp(24px,3.4vw,38px);border:3px solid rgba(0,0,0,.25);transition:transform .9s cubic-bezier(.4,.1,.3,1),opacity .9s;background-image:repeating-linear-gradient(to left,transparent 0 calc(var(--u) - 2px),rgba(255,255,255,.35) calc(var(--u) - 2px) var(--u))}
+.seg.r{background-color:var(--grn);border-radius:0 14px 14px 0}
+.seg.b{background-color:var(--blue);border-radius:14px 0 0 14px}
+.seg small{font-size:.5em;font-weight:700;margin-inline-start:8px;opacity:.95}
+.taken .seg.b{transform:translateY(118px);opacity:.9;border-radius:14px}
+.tray{height:110px;margin-top:10px;border:3px dashed var(--line);border-radius:16px;display:flex;align-items:center;justify-content:flex-start;padding:0 14px;color:var(--mut);font-weight:800}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.ctrl .big{font-size:20px;min-height:54px;padding:0 24px}
+.bsub{background:var(--blue);color:#fff}.badd{background:var(--grn);color:#fff}
+.eqs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-top:18px}
+.eq{border-radius:18px;padding:12px;text-align:center;font-size:clamp(28px,4.4vw,48px);font-weight:900;border:3px solid var(--line);background:var(--card);opacity:.55;transition:opacity .3s,border-color .3s,transform .3s}
+.eq.on{opacity:1;transform:scale(1.03)}
+.eq.s.on{border-color:var(--blue)}.eq.a.on{border-color:var(--grn)}
+.eq small{display:block;font-size:15px;color:var(--mut);font-weight:700}
+.eq .nb{color:var(--blue)}.eq .nr{color:var(--grn)}.eq .na{color:var(--org)}
+.swap{display:flex;flex-direction:column;align-items:center;color:var(--mut);font-weight:800;font-size:14px}
+.swap svg{width:60px;height:40px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-top:14px}
+.pick input{width:74px;height:44px;font:inherit;font-size:20px;text-align:center;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.small{font-size:14px;color:var(--mut)}
+@media(max-width:700px){.eqs{grid-template-columns:minmax(0,1fr)}.swap svg{transform:rotate(90deg)}.bar{height:64px}}
+</style>
+<section id="see"><div class="wrap">
+ <div class="sh"><span class="n">أشاهد</span><h2>أطرح جزءًا، ثم أرجعه بالجمع</h2></div>
+ <div class="card">
+  <div class="say" id="say"></div>
+  <div class="bm" id="bm">
+   <div class="whole" id="whole"><b id="wholeN"></b><div class="br"></div></div>
+   <div class="bar" id="bar"><div class="seg r" id="segR"></div><div class="seg b" id="segB"></div></div>
+   <div class="tray" id="tray">هنا يذهب الجزء الذي نطرحه</div>
+  </div>
+  <div class="ctrl">
+   <button class="big bsub" id="bSub"></button>
+   <button class="big badd" id="bAdd" disabled></button>
+  </div>
+  <div class="eqs">
+   <div class="eq s" id="eqS"><small>الطرح</small><span id="eqSt"></span></div>
+   <div class="swap"><svg viewBox="0 0 60 40"><path d="M6 12h46M42 3l10 9-10 9M54 28H8M18 19 8 28l10 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>عكس بعض</div>
+   <div class="eq a" id="eqA"><small>الجمع للتحقّق</small><span id="eqAt"></span></div>
+  </div>
+  <div class="pick">
+   <button class="b2" id="bBook">مثال الكتاب ٢٥ − ١٠</button>
+   <button class="b2" id="bFish">الأسماك ٩٧ − ٣٨</button>
+   <button class="b3" id="bRnd">مسألة أخرى</button>
+   <span class="small">أو اكتب:</span><input id="ia" inputmode="numeric" maxlength="2" value="٥٢" aria-label="العدد الأول"><span>−</span><input id="ib" inputmode="numeric" maxlength="2" value="١٧" aria-label="العدد المطروح"><button class="b1" id="bGo">اعرض</button>
+   <span class="small" id="err"></span>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.fam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center}
+@media(max-width:800px){.fam{grid-template-columns:minmax(0,1fr)}}
+.bond{width:100%;max-width:360px;margin:auto;display:block}
+.bond circle{stroke-width:5}
+.bond text{font-family:Tajawal,sans-serif;font-weight:900;font-size:40px;text-anchor:middle;dominant-baseline:central}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fact{border-radius:16px;padding:12px;text-align:center;font-size:clamp(24px,3.4vw,36px);font-weight:900;border:3px solid var(--line);background:var(--card);opacity:.15;transform:scale(.9);transition:opacity .5s,transform .5s}
+.fact.show{opacity:1;transform:none}
+.fact.add{border-color:var(--grn)}.fact.sub{border-color:var(--blue)}
+.fact small{display:block;font-size:14px;color:var(--mut);font-weight:700}
+</style>
+<section id="family"><div class="wrap">
+ <div class="sh"><span class="n">أفهم</span><h2>عائلة الحقائق: ثلاثة أعداد وأربع جمل</h2></div>
+ <div class="card fam">
+  <div>
+   <svg class="bond" viewBox="0 0 360 300" aria-label="رابطة الأعداد">
+    <line x1="180" y1="80" x2="85" y2="215" stroke="#888" stroke-width="5"/><line x1="180" y1="80" x2="275" y2="215" stroke="#888" stroke-width="5"/>
+    <circle cx="180" cy="72" r="58" fill="#fff3e0" stroke="#f28c28"/><text x="180" y="72" fill="#c25e00" id="fa"></text>
+    <circle cx="85" cy="225" r="54" fill="#e3eefe" stroke="#1e6fd9"/><text x="85" y="225" fill="#174a9c" id="fb"></text>
+    <circle cx="275" cy="225" r="54" fill="#dff5e6" stroke="#20a464"/><text x="275" y="225" fill="#17663a" id="fr"></text>
+   </svg>
+   <p class="small" style="text-align:center">العدد الكبير في الأعلى هو الكل، والعددان في الأسفل هما الجزآن.</p>
+  </div>
+  <div>
+   <div class="facts" id="facts"></div>
+   <div class="ctrl"><button class="b1 big" id="bFam">أظهر الجملة التالية</button><button class="b2" id="bFamR">من البداية</button></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.gtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}.dots i{width:22px;height:22px;border-radius:50%;background:var(--soft)}
+.dots i.ok{background:var(--ok)}.dots i.no{background:var(--red)}.dots i.cur{outline:3px solid var(--teal)}
+.score{font-size:22px;font-weight:900;color:var(--teal2)}
+.gbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:860px){.gbody{grid-template-columns:minmax(0,1fr)}}
+.paper{background:#fffdf3;color:#222;border:2px solid #e6dcae;border-radius:16px;padding:14px;text-align:center;box-shadow:0 4px 0 #e6dcae}
+.paper .who{font-weight:900;font-size:20px;margin-bottom:6px}
+.pv{border-collapse:collapse;font-weight:900;margin:auto}
+.pv th{font-size:14px;padding:4px 10px;border:2px solid #333}
+.pv th.o{background:#cfe8c9;color:#1d3b19}.pv th.t{background:#f9d9ae;color:#4a2c06}
+.pv.add th{background:#d7e3fb;color:#123a7a}
+.pv th.m,.pv td.m{border:0;background:none;width:30px}
+.pv td{border-inline:2px solid #333;text-align:center;width:62px;height:52px;font-size:34px;padding:0}
+.pv tr:last-child td:not(.m){border-bottom:2px solid #333;border-top:3px solid #333}
+.pv tr.bx td{height:36px;font-size:20px;color:var(--red)}
+.paper .pv td{color:#222}.paper .pv td.res{color:#0d47a1;font-family:"Comic Sans MS",Tajawal,cursive}
+.cell{width:100%;height:100%;min-height:50px;display:flex;align-items:center;justify-content:center;background:transparent;border-radius:0;padding:0;font-size:32px;color:var(--teal2)}
+.cell.act{background:light-dark(#fff3c4,#4a4214)}.cell.ok{color:var(--ok)}.cell.no{color:var(--red)}
+.carry{width:34px;height:30px;min-height:30px;border:2px solid #3b6fd1;border-radius:5px;font-size:18px;color:#3b6fd1;padding:0}
+.carry.act{background:light-dark(#fff3c4,#4a4214)}
+.task{font-size:19px;font-weight:800;margin:0 0 8px}
+.kp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:10px;max-width:420px}
+.kp button{min-height:50px;font-size:24px;background:var(--soft);color:var(--ink);padding:0}
+.judge{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.judge button{font-size:20px;min-height:54px;flex:1}
+.jy{background:var(--ok);color:#fff}.jn{background:var(--red);color:#fff}
+.gfb{min-height:56px;border-radius:14px;padding:10px 14px;font-weight:800;font-size:18px;margin-top:12px;background:var(--soft)}
+.gfb.ok{background:light-dark(#dff5e6,#183a25);color:light-dark(#17663a,#8fe0ab)}
+.gfb.no{background:light-dark(#fde4e3,#3b1d1c);color:light-dark(#a3302c,#f5a3a0)}
+.stamp{display:inline-block;margin-top:8px;font-size:26px;font-weight:900;border:4px solid;border-radius:12px;padding:0 14px;transform:rotate(-8deg)}
+.stamp.ok{color:var(--ok)}.stamp.no{color:var(--red)}
+.end{text-align:center;padding:20px}.end .stars{font-size:56px;color:#ffb300;letter-spacing:8px}
+.conf{position:fixed;top:-20px;width:12px;height:18px;z-index:60;animation:fall 2.6s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+<section id="game"><div class="wrap">
+ <div class="sh"><span class="n">ألعب</span><h2>لعبة المحقّق: هل حلّ زميلي صحيح؟</h2></div>
+ <div class="card">
+  <div id="gPlay">
+   <div class="gtop"><div class="dots" id="gDots"></div><span class="score" id="gScore"></span></div>
+   <div class="gbody">
+    <div class="paper"><div class="who" id="gWho"></div><div id="gSub"></div><div id="gStamp"></div></div>
+    <div>
+     <p class="task" id="gTask"></p>
+     <div id="gAdd"></div>
+     <div class="kp" id="gKp"></div>
+     <div class="judge" id="gJudge" hidden><button class="jy" data-j="1">الحل صحيح ✓</button><button class="jn" data-j="0">الحل خطأ ✗</button></div>
+     <div class="gfb" id="gFb"></div>
+     <div class="ctrl" style="justify-content:flex-start"><button class="b1" id="gNext" hidden>الحالة التالية</button><button class="b2" id="gNew">لعبة جديدة</button></div>
+    </div>
+   </div>
+  </div>
+  <div class="end" id="gEnd" hidden>
+   <h2 id="gEndT"></h2><div class="stars" id="gStars"></div><p id="gEndP" style="font-size:20px"></p>
+   <button class="b3 big" id="gAgain" style="font-size:20px;min-height:54px">العب مرة أخرى</button>
+  </div>
+ </div>
+</div></section>
+
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).replace(/\d/g,d=>AR[d]);
+const num=s=>{s=String(s).replace(/[٠-٩]/g,d=>AR.indexOf(d)).trim();return /^\d+$/.test(s)?+s:NaN};
+const $=i=>document.getElementById(i);
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const sp=n=>[Math.floor(n/10),n%10];
+let ac;function beep(ok){try{ac=ac||new AudioContext();const t=ac.currentTime;(ok?[523,659,784]:[220,180]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.type=ok?'triangle':'sawtooth';g.gain.setValueAtTime(.14,t+i*.11);g.gain.exponentialRampToValueAtTime(.001,t+i*.11+.22);o.connect(g).connect(ac.destination);o.start(t+i*.11);o.stop(t+i*.11+.28)})}catch(e){}}
+function confetti(){for(let i=0;i<60;i++){const d=document.createElement('div');d.className='conf';d.style.left=Math.random()*100+'vw';d.style.background=['#ffb300','#009688','#e53935','#1e6fd9','#20a464'][i%5];d.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),3600)}}
+function pair(){for(;;){const at=rnd(2,9),bt=rnd(1,at-1),ao=rnd(0,9),bo=rnd(0,9),a=at*10+ao,b=bt*10+bo;if(a-b>=10&&b>=5)return [a,b]}}
+
+/* ---------- أشاهد ---------- */
+const V={a:25,b:10,taken:false};
+function drawV(){
+ const {a,b}=V,r=a-b,bar=$('bar'),W=bar.clientWidth||600,u=W/a;
+ bar.style.setProperty('--u',u+'px');
+ $('segR').style.width=(r/a*100)+'%';$('segB').style.width=(b/a*100)+'%';
+ $('segR').innerHTML=`${ar(r)}<small>${V.taken?'الباقي':'الناتج'}</small>`;$('segB').innerHTML=`${ar(b)}<small>المطروح</small>`;
+ $('bm').classList.toggle('taken',V.taken);
+ $('whole').style.width=(V.taken?r/a*100:100)+'%';$('wholeN').textContent=ar(V.taken?r:a);
+ $('bSub').textContent=`− اطرح ${ar(b)}`;$('bAdd').textContent=`+ أرجع ${ar(b)} بالجمع`;
+ $('bSub').disabled=V.taken;$('bAdd').disabled=!V.taken;
+ $('eqSt').innerHTML=`<span class="na">${ar(a)}</span> − <span class="nb">${ar(b)}</span> = <span class="nr">${ar(r)}</span>`;
+ $('eqAt').innerHTML=`<span class="nr">${ar(r)}</span> + <span class="nb">${ar(b)}</span> = <span class="na">${ar(a)}</span>`;
+}
+function setV(a,b){V.a=a;V.b=b;V.taken=false;$('eqS').classList.remove('on');$('eqA').classList.remove('on');$('ia').value=ar(a);$('ib').value=ar(b);$('err').textContent='';
+ say(`هذا العدد ${ar(a)} كله. اضغط «اطرح ${ar(b)}» لنأخذ منه ${ar(b)}.`,'');drawV();setF();}
+function say(t,c){$('say').textContent=t;$('say').className='say '+(c||'')}
+$('bSub').onclick=()=>{V.taken=true;drawV();$('eqS').classList.add('on');$('eqA').classList.remove('on');beep(true);
+ say(`أخذنا ${ar(V.b)} من ${ar(V.a)} فبقي ${ar(V.a-V.b)}. الآن أرجع ${ar(V.b)} بالجمع، هل نعود إلى ${ar(V.a)}؟`,'sub')};
+$('bAdd').onclick=()=>{V.taken=false;drawV();$('eqA').classList.add('on');beep(true);
+ say(`أرجعنا ${ar(V.b)} فعدنا إلى ${ar(V.a)} نفسه! ${ar(V.a-V.b)} + ${ar(V.b)} = ${ar(V.a)}، إذن ناتج الطرح صحيح ✓`,'add');
+ setTimeout(()=>$('eqS').classList.add('on'),300)};
+$('bBook').onclick=()=>setV(25,10);$('bFish').onclick=()=>setV(97,38);$('bRnd').onclick=()=>{const [a,b]=pair();setV(a,b)};
+$('bGo').onclick=()=>{const a=num($('ia').value),b=num($('ib').value);if(!(a>=10&&a<=99&&b>=1&&b<a)){$('err').textContent='اكتب عددًا من رقمين، والمطروح أصغر منه.';return}setV(a,b)};
+new ResizeObserver(()=>drawV()).observe($('bar'));
+
+/* ---------- عائلة الحقائق ---------- */
+let F=0;
+function setF(){const {a,b}=V,r=a-b;F=0;$('fa').textContent=ar(a);$('fb').textContent=ar(b);$('fr').textContent=ar(r);
+ const L=[['add',`${ar(r)} + ${ar(b)} = ${ar(a)}`,'جمع'],['add',`${ar(b)} + ${ar(r)} = ${ar(a)}`,'جمع'],['sub',`${ar(a)} − ${ar(b)} = ${ar(r)}`,'طرح'],['sub',`${ar(a)} − ${ar(r)} = ${ar(b)}`,'طرح']];
+ $('facts').innerHTML=L.map(f=>`<div class="fact ${f[0]}"><small>${f[2]}</small>${f[1]}</div>`).join('');$('bFam').disabled=false}
+$('bFam').onclick=()=>{const fs=$('facts').children;if(F<4){fs[F].classList.add('show');F++;beep(true)}if(F>=4)$('bFam').disabled=true};
+$('bFamR').onclick=setF;
+
+/* ---------- لعبة المحقّق ---------- */
+const NAMES=['خالد','فهد','سعد','عبدالله','محمد','تركي','ناصر','فيصل','سلمان','يوسف','عمر','بندر'];
+let G,act=null;
+function wrongOf(a,b){const [at,ao]=sp(a),[bt,bo]=sp(b);const opts=[];
+ if(ao<bo){opts.push((at-bt)*10+(bo-ao));opts.push((at-bt)*10+(ao+10-bo))}
+ opts.push(a-b+1,a-b-1,a-b+10);return opts.filter(x=>x>0&&x!==a-b&&x+b<=99)}
+function newGame(){const used=new Set(),names=[...NAMES].sort(()=>Math.random()-.5);
+ G={i:0,score:0,res:[],qs:Array.from({length:10},(_,k)=>{let a,b,w;do{[a,b]=pair();w=wrongOf(a,b)}while(used.has(a+'-'+b)||!w.length);used.add(a+'-'+b);
+  const right=Math.random()<.45;return {a,b,r:right?a-b:w[rnd(0,w.length-1)],who:names[k%names.length]}})};
+ $('gEnd').hidden=true;$('gPlay').hidden=false;load()}
+function pvSub(a,b,r){const [at,ao]=sp(a),[bt,bo]=sp(b),[rt,ro]=sp(r);
+ return `<table class="pv"><tr><th class="m"></th><th class="o">آحاد</th><th class="t">عشرات</th></tr><tr><td class="m"></td><td>${ar(ao)}</td><td>${ar(at)}</td></tr><tr><td class="m">−</td><td>${ar(bo)}</td><td>${bt?ar(bt):''}</td></tr><tr><td class="m"></td><td class="res">${ar(ro)}</td><td class="res">${rt?ar(rt):''}</td></tr></table>`}
+function pvAddIn(x,y){const [xt,xo]=sp(x),[yt,yo]=sp(y),s=x+y;
+ return `<table class="pv add"><tr><th class="m"></th><th>آحاد</th><th>عشرات</th></tr><tr class="bx"><td class="m"></td><td></td><td><button class="carry" data-c="c" aria-label="العدد المنقول"></button></td></tr><tr><td class="m"></td><td>${ar(xo)}</td><td>${xt?ar(xt):''}</td></tr><tr><td class="m">+</td><td>${ar(yo)}</td><td>${yt?ar(yt):''}</td></tr><tr><td class="m"></td><td><button class="cell" data-c="o" aria-label="آحاد ناتج الجمع"></button></td><td><button class="cell" data-c="t" aria-label="عشرات ناتج الجمع"></button></td></tr></table>`}
+function load(){const q=G.qs[G.i];G.phase='sum';G.v={};act=null;
+ $('gWho').textContent=`حلّ ${q.who}`;$('gSub').innerHTML=pvSub(q.a,q.b,q.r);$('gStamp').innerHTML='';
+ $('gTask').textContent=`١) أتحقّق: أجمع ناتج ${q.who} ${ar(q.r)} مع المطروح ${ar(q.b)}`;
+ $('gAdd').innerHTML=pvAddIn(q.r,q.b);setActive('o');
+ $('gJudge').hidden=true;$('gNext').hidden=true;$('gKp').hidden=false;$('gFb').className='gfb';$('gFb').textContent='اضغط على خانة الآحاد واكتب بلوحة الأرقام. إذا زاد مجموع الآحاد على ٩ اكتب ١ في المربع الأزرق.';
+ $('gDots').innerHTML=G.qs.map((_,k)=>`<i class="${G.res[k]===true?'ok':G.res[k]===false?'no':''}${k===G.i?' cur':''}"></i>`).join('');
+ $('gScore').textContent=`النقاط: ${ar(G.score)}`}
+function setActive(c){act=c;document.querySelectorAll('#gAdd [data-c]').forEach(x=>x.classList.toggle('act',x.dataset.c===c))}
+$('gKp').innerHTML=[1,2,3,4,5,6,7,8,9,0].map(d=>`<button data-d="${d}">${AR[d]}</button>`).join('')+'<button data-d="x" style="font-size:16px">مسح</button><button data-d="ok" class="b1" style="font-size:16px;background:var(--teal);color:#fff">تحقّق</button>';
+$('gAdd').addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c&&G.phase!=='done')setActive(c.dataset.c)});
+$('gKp').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!act)return;const d=b.dataset.d;
+ if(d==='ok'){checkStep();return}
+ const el=document.querySelector(`#gAdd [data-c="${act}"]`);
+ if(d==='x'){el.textContent='';delete G.v[act];return}
+ el.textContent=AR[d];G.v[act]=+d;el.classList.remove('ok','no');
+ const order=G.phase==='fix'?['fo','ft']:['o','c','t'];
+ if(act==='o'&&G.phase!=='fix'){const q=G.qs[G.i];setActive((q.r%10)+(q.b%10)>=10?'c':'t')}
+ else{const i=order.indexOf(act);if(i>-1&&i<order.length-1)setActive(order[i+1])}});
+function checkStep(){const q=G.qs[G.i];
+ if(G.phase==='sum'){const s=q.r+q.b,[st,so]=sp(s);if(G.v.o===undefined){fb('اكتب رقم الآحاد أولًا.','');return}
+  const okO=G.v.o===so,okT=(G.v.t??0)===st;
+  document.querySelector('#gAdd [data-c="o"]').classList.add(okO?'ok':'no');document.querySelector('#gAdd [data-c="t"]').classList.add(okT?'ok':'no');
+  if(okO&&okT){const cb=document.querySelector('#gAdd [data-c="c"]');if((q.r%10)+(q.b%10)>=10&&cb&&!cb.textContent){cb.textContent='١';cb.style.color='var(--red)'}beep(true);G.phase='judge';$('gKp').hidden=true;$('gJudge').hidden=false;
+   $('gTask').textContent=`٢) ناتج الجمع ${ar(s)}. قارنه بالعدد الأول ${ar(q.a)}: هل حلّ ${q.who} صحيح؟`;fb(`أحسنت الجمع: ${ar(q.r)} + ${ar(q.b)} = ${ar(s)}`,'ok')}
+  else{beep(false);fb(`راجع الجمع: ${ar(q.r%10)} + ${ar(q.b%10)} = ${ar(q.r%10+q.b%10)}${q.r%10+q.b%10>=10?'، أكتب '+ar((q.r%10+q.b%10)%10)+' وأنقل ١ إلى العشرات':''}. ثم أجمع العشرات.`,'no')}}
+ else if(G.phase==='fix'){const r=q.a-q.b,[rt,ro]=sp(r);if(G.v.fo===undefined){fb('اكتب رقم الآحاد.','');return}
+  const ok=G.v.fo===ro&&(G.v.ft??0)===rt;
+  if(ok){G.score+=2;G.res[G.i]=G.res[G.i]!==false;finishRound(`ممتاز! صحّحت الحل: ${ar(q.a)} − ${ar(q.b)} = ${ar(r)}، وأتحقّق: ${ar(r)} + ${ar(q.b)} = ${ar(q.a)} ✓`,true)}
+  else{beep(false);fb(q.a%10<q.b%10?`تذكّر إعادة التجميع: ${ar(q.a%10)} لا تكفي لطرح ${ar(q.b%10)}، فأفكّ عشرة.`:'راجع الطرح: الآحاد ثم العشرات.','no')}}}
+function fb(t,c){$('gFb').className='gfb '+(c||'');$('gFb').textContent=t}
+$('gJudge').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||G.phase!=='judge')return;const q=G.qs[G.i],right=q.r===q.a-q.b,said=b.dataset.j==='1',s=q.r+q.b;
+ if(said===right){G.score+=right?2:1;
+  if(right){G.res[G.i]=true;$('gStamp').innerHTML='<span class="stamp ok">صحيح ✓</span>';finishRound(`صحيح! ${ar(s)} يساوي ${ar(q.a)}، إذن حلّ ${q.who} صحيح.`,true)}
+  else{beep(true);$('gStamp').innerHTML='<span class="stamp no">خطأ ✗</span>';G.phase='fix';$('gJudge').hidden=true;$('gKp').hidden=false;
+   $('gTask').textContent=`٣) أحسنت! ${ar(s)} لا يساوي ${ar(q.a)}. الآن اكتب الناتج الصحيح لـ ${ar(q.a)} − ${ar(q.b)}`;
+   $('gAdd').innerHTML=$('gAdd').innerHTML+`<table class="pv" style="margin-top:12px"><tr><th class="m"></th><th class="o">آحاد</th><th class="t">عشرات</th></tr><tr><td class="m"></td><td>${ar(q.a%10)}</td><td>${ar(Math.floor(q.a/10))}</td></tr><tr><td class="m">−</td><td>${ar(q.b%10)}</td><td>${q.b>=10?ar(Math.floor(q.b/10)):''}</td></tr><tr><td class="m"></td><td><button class="cell" data-c="fo" aria-label="آحاد الناتج الصحيح"></button></td><td><button class="cell" data-c="ft" aria-label="عشرات الناتج الصحيح"></button></td></tr></table>`;
+   setActive('fo');fb('الحل خطأ لأن ناتج الجمع لا يساوي العدد الأول. صحّحه.','ok')}}
+ else{G.res[G.i]=false;beep(false);
+  if(right)finishRound(`انتبه! ${ar(s)} يساوي ${ar(q.a)} تمامًا، إذن حلّ ${q.who} صحيح.`,false,'<span class="stamp ok">صحيح ✓</span>');
+  else{$('gStamp').innerHTML='<span class="stamp no">خطأ ✗</span>';finishRound(`انتبه! ${ar(s)} لا يساوي ${ar(q.a)}، إذن الحل خطأ. الصحيح: ${ar(q.a)} − ${ar(q.b)} = ${ar(q.a-q.b)}`,false)}}});
+function finishRound(t,ok,stamp){if(stamp)$('gStamp').innerHTML=stamp;G.phase='done';if(G.res[G.i]===undefined)G.res[G.i]=ok;if(ok)beep(true);
+ fb(t,ok?'ok':'no');$('gKp').hidden=true;$('gJudge').hidden=true;$('gNext').hidden=false;$('gNext').textContent=G.i===9?'النتيجة':'الحالة التالية';
+ $('gScore').textContent=`النقاط: ${ar(G.score)}`;$('gDots').children[G.i].className=(G.res[G.i]?'ok':'no')+' cur'}
+$('gNext').onclick=()=>{if(G.i<9){G.i++;load()}else{const n=G.res.filter(Boolean).length,st=n>=9?3:n>=6?2:n>=3?1:0;
+ $('gPlay').hidden=true;$('gEnd').hidden=false;$('gEndT').textContent=st===3?'محقّق ممتاز!':st===2?'أحسنت أيها المحقّق!':'تدرّب أكثر وستصبح محقّقًا ماهرًا';
+ $('gStars').textContent='★'.repeat(st)+'☆'.repeat(3-st);$('gEndP').textContent=`فحصت ١٠ حلول، وأصبت في ${ar(n)} منها. نقاطك: ${ar(G.score)}`;if(st===3)confetti()}};
+$('gNew').onclick=newGame;$('gAgain').onclick=newGame;
+
+setV(25,10);newGame();
+}
+</script>
+</body>
+</html>

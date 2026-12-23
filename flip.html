@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اقلب الطرح إلى جمع</title>
+<meta name="claude:search" content="شاشة عرض كبيرة للسبورة تعرض مسألة طرح رأسية بحجم ضخم بلا أي كلام، وأيقونة قلب تحوّلها بحركة إلى مسألة جمع: يتبادل العدد الأول والناتج مكانيهما وتتحول إشارة الطرح إلى جمع، ليفهم الطالب أن الطرح عكس الجمع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfdfc,#0d1918);--ink:light-dark(#163330,#e4f2f0);--a:#ef7d10;--b:#1e6fd9;--r:#1f9d5c;--btn:light-dark(#e8f3f1,#1b3633)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;overflow:hidden;height:100dvh;display:grid;place-items:center;-webkit-user-select:none;user-select:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.stage{position:relative;font-size:min(19vh,26vw);width:3.4em;height:3.65em;direction:ltr;font-weight:900;line-height:1;font-variant-numeric:tabular-nums;margin-top:-1.1em}
+.num{position:absolute;left:0;width:2.15em;text-align:right;height:1em;display:flex;align-items:center;justify-content:flex-end;will-change:transform}
+.num.a{color:var(--a)}.num.b{color:var(--b);top:1.15em}.num.r{color:var(--r)}
+.s0{top:0}.s2{top:2.62em}
+.line{position:absolute;left:-.05em;width:3.35em;top:2.38em;height:.09em;border-radius:.05em;background:var(--ink)}
+.sign{position:absolute;left:2.45em;top:1.27em;width:.72em;height:.72em;transition:transform .9s cubic-bezier(.5,0,.3,1)}
+.sign i{position:absolute;background:var(--ink);border-radius:.05em}
+.sign .h{left:0;right:0;top:50%;height:.13em;transform:translateY(-50%)}
+.sign .v{top:0;bottom:0;left:50%;width:.13em;transform:translateX(-50%) scaleY(0);transition:transform .5s .35s cubic-bezier(.3,1.5,.5,1)}
+body.add .sign{transform:rotate(180deg)}
+body.add .sign .v{transform:translateX(-50%) scaleY(1)}
+.flip{position:fixed;bottom:max(18px,3vh);left:50%;transform:translateX(-50%);width:min(15vh,110px);height:min(15vh,110px);border-radius:50%;border:0;background:#ffb300;box-shadow:0 6px 0 #b37d00,0 10px 24px rgba(0,0,0,.2);cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.flip:active{transform:translateX(-50%) translateY(4px);box-shadow:0 2px 0 #b37d00}
+.flip svg{width:62%;height:62%;transition:transform .9s cubic-bezier(.5,0,.3,1)}
+body.add .flip svg{transform:rotate(180deg)}
+.ic{position:fixed;width:58px;height:58px;border-radius:16px;border:0;background:var(--btn);color:var(--ink);display:grid;place-items:center;cursor:pointer;text-decoration:none;opacity:.75}
+.ic:hover{opacity:1}.ic svg{width:30px;height:30px}
+.next{bottom:max(18px,3vh);right:max(18px,3vw)}.prev{bottom:max(18px,3vh);right:calc(max(18px,3vw) + 70px)}
+.fs{bottom:max(18px,3vh);left:max(18px,3vw)}.home{top:max(14px,2vh);right:max(14px,2vw)}
+button:focus-visible,a:focus-visible{outline:4px solid #ffb300;outline-offset:3px}
+@media(max-width:520px){.flip{width:80px;height:80px}.ic{width:50px;height:50px}.prev{right:calc(max(18px,3vw) + 58px)}}
+</style>
+</head>
+<body>
+<a class="ic home" href="index.html#home" aria-label="المنصة"><svg viewBox="0 0 32 32"><path d="M4 15 16 4l12 11" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v14h6v-8h4v8h6V13" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></a>
+
+<div class="stage" id="stage">
+ <div class="num a s0" id="nA"></div>
+ <div class="num b" id="nB"></div>
+ <div class="sign" aria-hidden="true"><i class="h"></i><i class="v"></i></div>
+ <div class="line"></div>
+ <div class="num r s2" id="nR"></div>
+</div>
+
+<button class="flip" id="flip" aria-label="اقلب المسألة"><svg viewBox="0 0 48 48"><path d="M38 18A15 15 0 0 0 11 13" fill="none" stroke="#3a2800" stroke-width="5" stroke-linecap="round"/><path d="M10 4v10h10" fill="none" stroke="#3a2800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 30a15 15 0 0 0 27 5" fill="none" stroke="#3a2800" stroke-width="5" stroke-linecap="round"/><path d="M38 44V34H28" fill="none" stroke="#3a2800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="ic next" id="next" aria-label="المسألة التالية"><svg viewBox="0 0 32 32"><path d="M20 6 10 16l10 10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="ic prev" id="prev" aria-label="المسألة السابقة"><svg viewBox="0 0 32 32"><path d="m12 6 10 10-10 10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<button class="ic fs" id="fs" aria-label="ملء الشاشة"><svg viewBox="0 0 32 32"><path d="M5 12V5h7M27 12V5h-7M5 20v7h7M27 20v7h-7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+<script>
+{
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).replace(/\d/g,d=>AR[d]);
+const $=i=>document.getElementById(i);
+const LIST=[[25,10],[36,20],[52,12],[21,3],[32,14],[85,48],[42,17],[57,30],[60,10],[42,5],[75,41],[41,26],[74,28],[56,28],[56,11],[47,31],[97,38],[23,16]];
+let i=0,add=false,busy=false;
+function show(){const [a,b]=LIST[i],r=a-b;add=false;document.body.classList.remove('add');
+ $('nA').textContent=ar(a);$('nB').textContent=ar(b);$('nR').textContent=ar(r);
+ $('nA').className='num a s0';$('nR').className='num r s2';$('nA').style.transform=$('nR').style.transform=''}
+function flip(){if(busy)return;busy=true;add=!add;
+ const st=$('stage'),em=parseFloat(getComputedStyle(st).fontSize),D=2.62*em,X=1.05*em;
+ const top=add?$('nA'):$('nR'),bot=add?$('nR'):$('nA'); // top element goes down, bottom element goes up
+ const dur=1100,ease='cubic-bezier(.5,0,.3,1)';
+ const down=top.animate([{transform:'translate(0,0)'},{transform:`translate(${-X}px,${D/2}px) scale(1.06)`},{transform:`translate(0,${D}px)`}],{duration:dur,easing:ease,fill:'forwards'});
+ const up=bot.animate([{transform:'translate(0,0)'},{transform:`translate(${X}px,${-D/2}px) scale(1.06)`},{transform:`translate(0,${-D}px)`}],{duration:dur,easing:ease,fill:'forwards'});
+ document.body.classList.toggle('add',add);
+ Promise.all([down.finished,up.finished]).then(()=>{
+  top.classList.replace('s0','s2');bot.classList.replace('s2','s0');down.cancel();up.cancel();busy=false});
+}
+$('flip').onclick=flip;
+$('next').onclick=()=>{if(busy)return;i=(i+1)%LIST.length;show()};
+$('prev').onclick=()=>{if(busy)return;i=(i-1+LIST.length)%LIST.length;show()};
+$('fs').onclick=()=>{try{const d=document,el=d.documentElement;if(d.fullscreenElement||d.webkitFullscreenElement)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const r=(el.requestFullscreen||el.webkitRequestFullscreen).call(el);if(r&&r.catch)r.catch(()=>{$('fs').hidden=true})}}catch(e){$('fs').hidden=true}};
+document.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}else if(e.key==='ArrowLeft')$('next').click();else if(e.key==='ArrowRight')$('prev').click()});
+show();
+}
+</script>
+</body>
+</html>
